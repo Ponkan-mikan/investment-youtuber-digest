@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09",
+  "generatedAt": "2026-12-10",
   "windowDays": 7,
   "tickers": {
     "RXRX": {
@@ -11,59 +11,58 @@
       "prevWeek": 0
     },
     "MSFT": {
-      "thisWeek": 11,
-      "prevWeek": 15
+      "thisWeek": 12,
+      "prevWeek": 12
     },
     "META": {
-      "thisWeek": 1,
-      "prevWeek": 2
+      "thisWeek": 2,
+      "prevWeek": 1
     },
     "GOOGL": {
-      "thisWeek": 12,
-      "prevWeek": 15
+      "thisWeek": 11,
+      "prevWeek": 14
     },
     "UBER": {
       "thisWeek": 6,
-      "prevWeek": 4
+      "prevWeek": 5
     },
     "RBK": {
       "thisWeek": 0,
       "prevWeek": 0
     },
     "SOFI": {
-      "thisWeek": 1,
-      "prevWeek": 5
+      "thisWeek": 0,
+      "prevWeek": 6
     },
     "ASML": {
       "thisWeek": 1,
-      "prevWeek": 2
+      "prevWeek": 1
     },
     "LRCX": {
       "thisWeek": 0,
       "prevWeek": 0
     },
     "MU": {
-      "thisWeek": 7,
-      "prevWeek": 18
+      "thisWeek": 9,
+      "prevWeek": 13
     },
     "Z": {
       "thisWeek": 0,
       "prevWeek": 2
     },
     "WMT": {
-      "thisWeek": 4,
-      "prevWeek": 0,
-      "status": "new"
+      "thisWeek": 3,
+      "prevWeek": 1,
+      "status": "spike",
+      "wowPct": 200
     },
     "COST": {
       "thisWeek": 0,
       "prevWeek": 0
     },
     "TSLA": {
-      "thisWeek": 11,
-      "prevWeek": 3,
-      "status": "spike",
-      "wowPct": 267
+      "thisWeek": 9,
+      "prevWeek": 6
     },
     "KO": {
       "thisWeek": 2,
@@ -71,17 +70,18 @@
       "status": "new"
     },
     "NVDA": {
-      "thisWeek": 52,
+      "thisWeek": 48,
       "prevWeek": 34
     },
     "PANW": {
-      "thisWeek": 0,
-      "prevWeek": 2
+      "thisWeek": 1,
+      "prevWeek": 1
     },
     "GOOG": {
-      "thisWeek": 8,
-      "prevWeek": 0,
-      "status": "new"
+      "thisWeek": 7,
+      "prevWeek": 1,
+      "status": "spike",
+      "wowPct": 600
     },
     "RIVN": {
       "thisWeek": 0,
@@ -105,32 +105,32 @@
       "prevWeek": 2
     },
     "PLTR": {
-      "thisWeek": 4,
-      "prevWeek": 10
+      "thisWeek": 2,
+      "prevWeek": 8
     },
     "RKLB": {
-      "thisWeek": 3,
-      "prevWeek": 2
+      "thisWeek": 4,
+      "prevWeek": 1,
+      "status": "spike",
+      "wowPct": 300
     },
     "APLD": {
-      "thisWeek": 4,
-      "prevWeek": 2,
-      "status": "spike",
-      "wowPct": 100
+      "thisWeek": 2,
+      "prevWeek": 4
     },
     "SMCI": {
       "thisWeek": 0,
       "prevWeek": 2
     },
     "NBIS": {
-      "thisWeek": 10,
+      "thisWeek": 11,
       "prevWeek": 1,
       "status": "spike",
-      "wowPct": 900
+      "wowPct": 1000
     },
     "BMNR": {
       "thisWeek": 8,
-      "prevWeek": 5
+      "prevWeek": 7
     },
     "SPY": {
       "thisWeek": 2,
@@ -145,8 +145,8 @@
       "prevWeek": 0
     },
     "INTC": {
-      "thisWeek": 4,
-      "prevWeek": 6
+      "thisWeek": 3,
+      "prevWeek": 5
     },
     "RH": {
       "thisWeek": 0,
@@ -172,13 +172,13 @@
     },
     "SOUN": {
       "thisWeek": 0,
-      "prevWeek": 2
+      "prevWeek": 1
     },
     "CRWV": {
-      "thisWeek": 10,
+      "thisWeek": 11,
       "prevWeek": 2,
       "status": "spike",
-      "wowPct": 400
+      "wowPct": 450
     },
     "WY": {
       "thisWeek": 0,
@@ -189,8 +189,9 @@
       "prevWeek": 0
     },
     "LULU": {
-      "thisWeek": 1,
-      "prevWeek": 0
+      "thisWeek": 2,
+      "prevWeek": 0,
+      "status": "new"
     },
     "VZ": {
       "thisWeek": 1,
@@ -202,9 +203,8 @@
     },
     "SNDK": {
       "thisWeek": 4,
-      "prevWeek": 1,
-      "status": "spike",
-      "wowPct": 300
+      "prevWeek": 0,
+      "status": "new"
     },
     "NET": {
       "thisWeek": 1,
@@ -215,14 +215,15 @@
       "prevWeek": 0
     },
     "IREN": {
-      "thisWeek": 7,
-      "prevWeek": 2,
+      "thisWeek": 8,
+      "prevWeek": 3,
       "status": "spike",
-      "wowPct": 250
+      "wowPct": 167
     },
     "ASTS": {
-      "thisWeek": 1,
-      "prevWeek": 0
+      "thisWeek": 2,
+      "prevWeek": 0,
+      "status": "new"
     },
     "MELI": {
       "thisWeek": 0,
@@ -238,7 +239,7 @@
     },
     "DUOL": {
       "thisWeek": 0,
-      "prevWeek": 1
+      "prevWeek": 0
     },
     "MA": {
       "thisWeek": 0,
@@ -262,13 +263,13 @@
     },
     "BE": {
       "thisWeek": 1,
-      "prevWeek": 0
+      "prevWeek": 1
     },
     "TSM": {
       "thisWeek": 4,
-      "prevWeek": 2,
+      "prevWeek": 1,
       "status": "spike",
-      "wowPct": 100
+      "wowPct": 300
     },
     "MRVL": {
       "thisWeek": 1,
@@ -279,12 +280,12 @@
       "prevWeek": 0
     },
     "AVGO": {
-      "thisWeek": 2,
-      "prevWeek": 8
+      "thisWeek": 3,
+      "prevWeek": 6
     },
     "AMD": {
       "thisWeek": 16,
-      "prevWeek": 11
+      "prevWeek": 9
     },
     "DAL": {
       "thisWeek": 0,
@@ -300,7 +301,7 @@
     },
     "AXON": {
       "thisWeek": 0,
-      "prevWeek": 2
+      "prevWeek": 1
     },
     "ORCL": {
       "thisWeek": 1,
@@ -325,7 +326,7 @@
     },
     "AMZN": {
       "thisWeek": 11,
-      "prevWeek": 8
+      "prevWeek": 6
     },
     "FUBO": {
       "thisWeek": 0,
@@ -365,8 +366,8 @@
       "prevWeek": 0
     },
     "AAPL": {
-      "thisWeek": 7,
-      "prevWeek": 4
+      "thisWeek": 5,
+      "prevWeek": 6
     },
     "TTD": {
       "thisWeek": 1,
@@ -428,11 +429,11 @@
     },
     "JNJ": {
       "thisWeek": 0,
-      "prevWeek": 2
+      "prevWeek": 1
     },
     "TGT": {
-      "thisWeek": 1,
-      "prevWeek": 0
+      "thisWeek": 0,
+      "prevWeek": 1
     },
     "LON:GRG": {
       "thisWeek": 0,
@@ -465,7 +466,7 @@
     },
     "ANET": {
       "thisWeek": 0,
-      "prevWeek": 2
+      "prevWeek": 1
     },
     "OSCR": {
       "thisWeek": 0,
@@ -520,10 +521,8 @@
       "prevWeek": 2
     },
     "VRT": {
-      "thisWeek": 3,
-      "prevWeek": 1,
-      "status": "spike",
-      "wowPct": 200
+      "thisWeek": 1,
+      "prevWeek": 3
     },
     "GSAT": {
       "thisWeek": 0,
@@ -612,7 +611,7 @@
     },
     "ADBE": {
       "thisWeek": 1,
-      "prevWeek": 0
+      "prevWeek": 1
     },
     "FVRR": {
       "thisWeek": 0,
@@ -660,7 +659,7 @@
     },
     "SPOT": {
       "thisWeek": 0,
-      "prevWeek": 1
+      "prevWeek": 0
     },
     "ABT": {
       "thisWeek": 0,
@@ -696,11 +695,11 @@
     },
     "SHOP": {
       "thisWeek": 0,
-      "prevWeek": 2
+      "prevWeek": 1
     },
     "ZETA": {
       "thisWeek": 0,
-      "prevWeek": 2
+      "prevWeek": 1
     },
     "DIS": {
       "thisWeek": 0,
@@ -723,8 +722,8 @@
       "prevWeek": 0
     },
     "UPST": {
-      "thisWeek": 1,
-      "prevWeek": 0
+      "thisWeek": 0,
+      "prevWeek": 1
     },
     "CLS": {
       "thisWeek": 0,
@@ -840,7 +839,7 @@
     },
     "CAT": {
       "thisWeek": 0,
-      "prevWeek": 2
+      "prevWeek": 1
     },
     "XOM": {
       "thisWeek": 2,
@@ -852,10 +851,8 @@
       "prevWeek": 0
     },
     "CRM": {
-      "thisWeek": 4,
-      "prevWeek": 2,
-      "status": "spike",
-      "wowPct": 100
+      "thisWeek": 3,
+      "prevWeek": 2
     },
     "CHTR": {
       "thisWeek": 0,
@@ -925,11 +922,11 @@
     },
     "DELL": {
       "thisWeek": 0,
-      "prevWeek": 3
+      "prevWeek": 1
     },
     "KSS": {
       "thisWeek": 0,
-      "prevWeek": 1
+      "prevWeek": 0
     },
     "BBY": {
       "thisWeek": 0,
@@ -937,11 +934,11 @@
     },
     "DLTR": {
       "thisWeek": 0,
-      "prevWeek": 3
+      "prevWeek": 2
     },
     "ZS": {
       "thisWeek": 0,
-      "prevWeek": 2
+      "prevWeek": 1
     },
     "KTOS": {
       "thisWeek": 0,
@@ -960,7 +957,7 @@
       "prevWeek": 0
     },
     "CHWY": {
-      "thisWeek": 0,
+      "thisWeek": 1,
       "prevWeek": 0
     },
     "NIO": {
@@ -968,8 +965,8 @@
       "prevWeek": 0
     },
     "MSTR": {
-      "thisWeek": 1,
-      "prevWeek": 1
+      "thisWeek": 0,
+      "prevWeek": 2
     },
     "KEEL": {
       "thisWeek": 0,
@@ -996,8 +993,9 @@
       "prevWeek": 0
     },
     "SPCX": {
-      "thisWeek": 1,
-      "prevWeek": 0
+      "thisWeek": 3,
+      "prevWeek": 0,
+      "status": "new"
     },
     "LMB": {
       "thisWeek": 0,
@@ -1064,8 +1062,9 @@
       "prevWeek": 0
     },
     "ETN": {
-      "thisWeek": 1,
-      "prevWeek": 0
+      "thisWeek": 2,
+      "prevWeek": 0,
+      "status": "new"
     },
     "GM": {
       "thisWeek": 0,
@@ -1157,7 +1156,7 @@
     },
     "CEG": {
       "thisWeek": 0,
-      "prevWeek": 3
+      "prevWeek": 2
     },
     "PEP": {
       "thisWeek": 0,
@@ -1214,7 +1213,7 @@
     },
     "GLW": {
       "thisWeek": 0,
-      "prevWeek": 1
+      "prevWeek": 0
     },
     "RSI": {
       "thisWeek": 0,
@@ -1309,8 +1308,8 @@
       "prevWeek": 0
     },
     "APH": {
-      "thisWeek": 1,
-      "prevWeek": 1
+      "thisWeek": 0,
+      "prevWeek": 2
     },
     "STRL": {
       "thisWeek": 0,
@@ -1567,11 +1566,11 @@
     },
     "AI": {
       "thisWeek": 0,
-      "prevWeek": 1
+      "prevWeek": 0
     },
     "DKS": {
       "thisWeek": 0,
-      "prevWeek": 1
+      "prevWeek": 0
     },
     "BRK.B": {
       "thisWeek": 1,
@@ -2291,7 +2290,7 @@
     },
     "GPN": {
       "thisWeek": 0,
-      "prevWeek": 2
+      "prevWeek": 1
     },
     "SW": {
       "thisWeek": 0,
@@ -2326,7 +2325,7 @@
       "prevWeek": 0
     },
     "ANT": {
-      "thisWeek": 0,
+      "thisWeek": 1,
       "prevWeek": 0
     },
     "WSM": {
@@ -2364,7 +2363,7 @@
     },
     "RED": {
       "thisWeek": 0,
-      "prevWeek": 1
+      "prevWeek": 0
     },
     "ADEN": {
       "thisWeek": 0,
@@ -2404,31 +2403,31 @@
     },
     "ANF": {
       "thisWeek": 0,
-      "prevWeek": 1
+      "prevWeek": 0
     },
     "BURL": {
       "thisWeek": 0,
-      "prevWeek": 1
+      "prevWeek": 0
     },
     "300750.SZ": {
       "thisWeek": 0,
-      "prevWeek": 1
+      "prevWeek": 0
     },
     "1211.HK": {
       "thisWeek": 0,
-      "prevWeek": 1
+      "prevWeek": 0
     },
     "1024.HK": {
       "thisWeek": 0,
-      "prevWeek": 1
+      "prevWeek": 0
     },
     "0855.HK": {
       "thisWeek": 0,
-      "prevWeek": 1
+      "prevWeek": 0
     },
     "NEB": {
       "thisWeek": 0,
-      "prevWeek": 2
+      "prevWeek": 1
     },
     "ADDYY": {
       "thisWeek": 0,
@@ -2575,36 +2574,36 @@
       "prevWeek": 1
     },
     "IESC": {
-      "thisWeek": 1,
-      "prevWeek": 1
+      "thisWeek": 0,
+      "prevWeek": 2
     },
     "KKR": {
-      "thisWeek": 1,
-      "prevWeek": 1
+      "thisWeek": 0,
+      "prevWeek": 2
     },
     "FGR": {
       "thisWeek": 0,
       "prevWeek": 1
     },
     "IFX": {
-      "thisWeek": 1,
-      "prevWeek": 0
+      "thisWeek": 0,
+      "prevWeek": 1
     },
     "CSRA": {
-      "thisWeek": 1,
-      "prevWeek": 0
+      "thisWeek": 0,
+      "prevWeek": 1
     },
     "TSN": {
-      "thisWeek": 1,
-      "prevWeek": 0
+      "thisWeek": 0,
+      "prevWeek": 1
     },
     "FMC": {
-      "thisWeek": 1,
-      "prevWeek": 0
+      "thisWeek": 0,
+      "prevWeek": 1
     },
     "TESB": {
-      "thisWeek": 1,
-      "prevWeek": 0
+      "thisWeek": 0,
+      "prevWeek": 1
     },
     "WOLF": {
       "thisWeek": 2,
@@ -2682,6 +2681,10 @@
       "prevWeek": 0
     },
     "CRED": {
+      "thisWeek": 1,
+      "prevWeek": 0
+    },
+    "DAI": {
       "thisWeek": 1,
       "prevWeek": 0
     }
@@ -2833,7 +2836,8 @@
       "2026-12-05": 1,
       "2026-12-07": 2,
       "2026-12-08": 2,
-      "2026-12-09": 3
+      "2026-12-09": 3,
+      "2026-12-10": 3
     },
     "META": {
       "2026-04-01": 4,
@@ -2948,7 +2952,8 @@
       "2026-11-25": 2,
       "2026-11-26": 1,
       "2026-11-27": 1,
-      "2026-12-09": 1
+      "2026-12-09": 1,
+      "2026-12-10": 1
     },
     "GOOGL": {
       "2026-04-01": 1,
@@ -3044,7 +3049,8 @@
       "2026-12-06": 2,
       "2026-12-07": 1,
       "2026-12-08": 1,
-      "2026-12-09": 1
+      "2026-12-09": 1,
+      "2026-12-10": 1
     },
     "UBER": {
       "2026-04-01": 2,
@@ -3107,7 +3113,8 @@
       "2026-12-04": 1,
       "2026-12-05": 1,
       "2026-12-08": 1,
-      "2026-12-09": 2
+      "2026-12-09": 2,
+      "2026-12-10": 1
     },
     "RBK": {
       "2026-04-01": 1
@@ -3353,7 +3360,8 @@
       "2026-12-06": 1,
       "2026-12-07": 1,
       "2026-12-08": 2,
-      "2026-12-09": 2
+      "2026-12-09": 2,
+      "2026-12-10": 2
     },
     "Z": {
       "2026-04-01": 1,
@@ -3515,7 +3523,8 @@
       "2026-12-04": 2,
       "2026-12-05": 1,
       "2026-12-08": 2,
-      "2026-12-09": 3
+      "2026-12-09": 3,
+      "2026-12-10": 1
     },
     "KO": {
       "2026-04-01": 1,
@@ -3718,7 +3727,8 @@
       "2026-12-06": 8,
       "2026-12-07": 4,
       "2026-12-08": 5,
-      "2026-12-09": 6
+      "2026-12-09": 6,
+      "2026-12-10": 7
     },
     "PANW": {
       "2026-04-01": 1,
@@ -3739,7 +3749,8 @@
       "2026-11-24": 2,
       "2026-11-25": 1,
       "2026-11-26": 1,
-      "2026-11-27": 1
+      "2026-11-27": 1,
+      "2026-12-10": 1
     },
     "GOOG": {
       "2026-04-01": 1,
@@ -4056,7 +4067,8 @@
       "2026-11-27": 1,
       "2026-12-06": 1,
       "2026-12-07": 1,
-      "2026-12-09": 1
+      "2026-12-09": 1,
+      "2026-12-10": 1
     },
     "APLD": {
       "2026-04-01": 1,
@@ -4205,7 +4217,8 @@
       "2026-12-06": 2,
       "2026-12-07": 2,
       "2026-12-08": 2,
-      "2026-12-09": 1
+      "2026-12-09": 1,
+      "2026-12-10": 2
     },
     "BMNR": {
       "2026-04-01": 3,
@@ -4355,7 +4368,8 @@
       "2026-12-05": 1,
       "2026-12-06": 1,
       "2026-12-08": 1,
-      "2026-12-09": 2
+      "2026-12-09": 2,
+      "2026-12-10": 2
     },
     "SPY": {
       "2026-04-01": 1,
@@ -4682,7 +4696,8 @@
       "2026-12-06": 2,
       "2026-12-07": 2,
       "2026-12-08": 2,
-      "2026-12-09": 1
+      "2026-12-09": 1,
+      "2026-12-10": 2
     },
     "WY": {
       "2026-04-05": 1,
@@ -4720,7 +4735,8 @@
       "2026-09-12": 1,
       "2026-09-23": 1,
       "2026-09-24": 1,
-      "2026-12-09": 1
+      "2026-12-09": 1,
+      "2026-12-10": 1
     },
     "VZ": {
       "2026-04-05": 1,
@@ -4884,7 +4900,8 @@
       "2026-12-05": 1,
       "2026-12-07": 1,
       "2026-12-08": 2,
-      "2026-12-09": 1
+      "2026-12-09": 1,
+      "2026-12-10": 2
     },
     "ASTS": {
       "2026-04-05": 1,
@@ -4912,7 +4929,8 @@
       "2026-10-16": 2,
       "2026-11-24": 1,
       "2026-11-25": 1,
-      "2026-12-09": 1
+      "2026-12-09": 1,
+      "2026-12-10": 1
     },
     "MELI": {
       "2026-04-08": 2,
@@ -5195,7 +5213,8 @@
       "2026-11-17": 3,
       "2026-11-18": 3,
       "2026-11-19": 1,
-      "2026-12-03": 1
+      "2026-12-03": 1,
+      "2026-12-10": 1
     },
     "TSM": {
       "2026-04-08": 2,
@@ -5408,7 +5427,8 @@
       "2026-11-29": 2,
       "2026-11-30": 1,
       "2026-12-05": 1,
-      "2026-12-06": 1
+      "2026-12-06": 1,
+      "2026-12-10": 1
     },
     "AMD": {
       "2026-04-08": 1,
@@ -5543,7 +5563,8 @@
       "2026-12-05": 5,
       "2026-12-06": 4,
       "2026-12-07": 2,
-      "2026-12-09": 2
+      "2026-12-09": 2,
+      "2026-12-10": 2
     },
     "DAL": {
       "2026-04-09": 1,
@@ -5816,7 +5837,8 @@
       "2026-12-05": 4,
       "2026-12-06": 2,
       "2026-12-08": 1,
-      "2026-12-09": 2
+      "2026-12-09": 2,
+      "2026-12-10": 1
     },
     "FUBO": {
       "2026-04-10": 1,
@@ -6663,7 +6685,8 @@
       "2026-11-23": 1,
       "2026-11-24": 2,
       "2026-11-25": 1,
-      "2026-12-03": 1
+      "2026-12-03": 1,
+      "2026-12-10": 1
     },
     "FVRR": {
       "2026-04-24": 1,
@@ -7403,7 +7426,8 @@
       "2026-12-01": 1,
       "2026-12-03": 1,
       "2026-12-08": 1,
-      "2026-12-09": 1
+      "2026-12-09": 1,
+      "2026-12-10": 1
     },
     "LLY": {
       "2026-05-26": 1,
@@ -7578,7 +7602,8 @@
       "2026-06-27": 1,
       "2026-06-28": 1,
       "2026-09-01": 1,
-      "2026-09-02": 1
+      "2026-09-02": 1,
+      "2026-12-10": 1
     },
     "NIO": {
       "2026-06-01": 1,
@@ -7666,7 +7691,8 @@
       "2026-10-21": 1,
       "2026-11-22": 1,
       "2026-11-23": 1,
-      "2026-12-09": 1
+      "2026-12-09": 1,
+      "2026-12-10": 2
     },
     "LMB": {
       "2026-06-05": 1,
@@ -7750,7 +7776,8 @@
       "2026-07-06": 1,
       "2026-09-17": 1,
       "2026-09-18": 1,
-      "2026-12-09": 1
+      "2026-12-09": 1,
+      "2026-12-10": 1
     },
     "GM": {
       "2026-06-14": 1,
@@ -9092,7 +9119,8 @@
       "2026-11-19": 1,
       "2026-11-20": 2,
       "2026-11-21": 2,
-      "2026-11-24": 1
+      "2026-11-24": 1,
+      "2026-12-10": 1
     },
     "WSM": {
       "2026-11-20": 1,
@@ -9412,6 +9440,9 @@
     },
     "CRED": {
       "2026-12-09": 1
+    },
+    "DAI": {
+      "2026-12-10": 1
     }
   }
 }
