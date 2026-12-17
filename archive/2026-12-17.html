@@ -1,0 +1,988 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>alphadigest — 2026-12-17</title>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <meta property="og:title" content="alphadigest">
+  <meta property="og:description" content="top investment voices, distilled.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg:      #08080c;
+      --surface: #0c0c10;
+      --border:  #1a1a1e;
+      --brand:   #00ff88;
+      --text:    #ffffff;
+      --muted:   rgba(255,255,255,0.5);
+      --dim:     rgba(255,255,255,0.3);
+      --red:     #ff4444;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; background: var(--bg); }
+    body {
+      font-family: 'JetBrains Mono', 'Courier New', monospace;
+      background: transparent; color: var(--text); min-height: 100vh; font-size: 14px;
+    }
+    ::-webkit-scrollbar { width: 4px; }
+    ::-webkit-scrollbar-track { background: var(--bg); }
+    ::-webkit-scrollbar-thumb { background: var(--border); }
+
+    /* header */
+    header {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(8,8,12,0.92); backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: 0 clamp(16px,4vw,48px);
+    }
+    .header-inner {
+      max-width: 1440px; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between;
+      height: 52px;
+    }
+    .tv-tape {
+      position: sticky; top: 52px; z-index: 99;
+      background: rgba(8,8,12,0.95);
+      border-bottom: 1px solid var(--border);
+      height: 46px; overflow: hidden;
+    }
+    .tv-tape .tradingview-widget-container,
+    .tv-tape .tradingview-widget-container__widget { height: 46px !important; }
+    .ad-logo {
+      display: inline-flex; align-items: center; font-size: 18px;
+      line-height: 1; letter-spacing: -0.5px; text-decoration: none; flex-shrink: 0;
+    }
+    .ad-logo__cursor {
+      display: inline-block; width: 2px; height: 1.1em;
+      background: var(--brand); opacity: 0.8; border-radius: 1px; margin-right: 7px;
+      animation: blink 1.2s step-end infinite;
+    }
+    .ad-logo__alpha { color: var(--brand); font-weight: 700; }
+    .ad-logo__digest { color: var(--text); font-weight: 400; opacity: 0.5; }
+    @keyframes blink { 50% { opacity: 0; } }
+    nav { display: flex; align-items: center; gap: 4px; flex-shrink: 0; }
+    .nav-link {
+      font-size: 0.7rem; color: var(--muted); text-decoration: none;
+      padding: 4px 11px; border: 1px solid var(--border); border-radius: 2px;
+      font-family: inherit; transition: all 150ms ease;
+    }
+    .nav-link:hover { color: var(--brand); border-color: rgba(0,255,136,0.3); }
+
+    /* executive summary / hero */
+    .exec-summary {
+      max-width: 1440px; margin: 0 auto;
+      padding: clamp(24px,4vw,44px) clamp(16px,4vw,48px) clamp(16px,3vw,28px);
+    }
+    .exec-inner {
+      border-left: 3px solid var(--exec-accent, rgba(255,255,255,0.15));
+      padding-left: 18px;
+    }
+    .exec-header {
+      display: flex; align-items: center; gap: 20px; flex-wrap: wrap; margin-bottom: 14px;
+    }
+    .exec-label {
+      font-size: 0.82rem; font-weight: 700; color: var(--brand); letter-spacing: 1px; flex-shrink: 0;
+    }
+    .exec-stats-row {
+      display: flex; align-items: center; gap: 14px; flex-wrap: wrap; font-size: 0.7rem;
+    }
+    .exec-date { color: var(--brand); font-weight: 700; border: 1px solid rgba(0,255,136,0.25); padding: 1px 8px; border-radius: 2px; }
+    .exec-stat-total { color: var(--muted); }
+    .exec-stat-bull  { color: var(--brand); }
+    .exec-stat-bear  { color: var(--red); }
+    .exec-stat-neut  { color: var(--muted); }
+    /* heatmap */
+    .exec-heatmap {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 2px; overflow: hidden; margin-bottom: 12px;
+    }
+    .heatmap-titlebar {
+      display: flex; align-items: center;
+      padding: 8px 14px; border-bottom: 1px solid var(--border);
+      background: rgba(0,255,136,0.04);
+    }
+    .heatmap-title-link {
+      font-size: 0.6rem; letter-spacing: 2px; color: var(--brand); text-decoration: none;
+    }
+    .heatmap-title-link:hover { text-decoration: underline; opacity: 0.8; }
+    .heatmap-ext-icon { font-size: 0.55rem; color: var(--dim); margin-left: 6px; }
+    .heatmap-body { height: 420px; }
+    .heatmap-body .tradingview-widget-container,
+    .heatmap-body .tradingview-widget-container__widget { height: 100% !important; }
+    /* brief + key points */
+    .exec-brief-grid {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 12px;
+    }
+    .exec-brief, .exec-keypoints {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 2px; padding: 16px 18px;
+    }
+    .block-label { font-size: 0.58rem; color: var(--brand); letter-spacing: 2px; margin-bottom: 10px; }
+    .brief-text { font-size: 0.82rem; line-height: 1.85; color: rgba(255,255,255,0.78); }
+    .keypoint-list { list-style: none; display: flex; flex-direction: column; gap: 7px; }
+    .keypoint-list li {
+      font-size: 0.78rem; color: rgba(255,255,255,0.78); line-height: 1.5;
+      display: flex; gap: 8px; align-items: flex-start;
+    }
+    .keypoint-list li::before { content: '→'; color: var(--brand); flex-shrink: 0; }
+    /* top tickers */
+    .exec-tickers {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 2px; padding: 12px 18px;
+    }
+    .ticker-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+    .ticker-chip {
+      display: flex; align-items: center; gap: 8px;
+      background: rgba(255,255,255,0.04); border: 1px solid var(--border);
+      border-radius: 2px; padding: 6px 12px; font-size: 0.72rem;
+      text-decoration: none; color: var(--text);
+    }
+    .ticker-chip:hover { border-color: rgba(0,255,136,0.3); }
+    .chip-sym { color: var(--brand); font-weight: 700; font-size: 0.78rem; }
+    .chip-price { color: var(--muted); }
+    .chip-chg-up { color: var(--brand); }
+    .chip-chg-dn { color: var(--red); }
+    .chip-count { color: var(--dim); font-size: 0.66rem; }
+    .chip-badge-spike {
+      color: var(--brand); font-weight: 700; font-size: 0.64rem;
+      border: 1px solid rgba(0,255,136,0.35); padding: 0 5px; border-radius: 2px;
+      background: rgba(0,255,136,0.07);
+    }
+    .chip-badge-new {
+      color: #ffaa00; font-weight: 700; font-size: 0.64rem; letter-spacing: 0.08em;
+      border: 1px solid rgba(255,170,0,0.4); padding: 0 5px; border-radius: 2px;
+    }
+    /* trending tickers (クリックでフィルタ) */
+    .exec-trending { margin-bottom: 12px; }
+    .trend-chip {
+      display: flex; align-items: center; gap: 8px;
+      background: rgba(255,255,255,0.04); border: 1px solid var(--border);
+      border-radius: 2px; padding: 6px 12px; font-size: 0.72rem;
+      color: var(--text); font-family: inherit; cursor: pointer;
+      transition: all 150ms ease;
+    }
+    .trend-chip:hover { border-color: rgba(0,255,136,0.3); }
+    .trend-chip.active {
+      background: rgba(0,255,136,0.12); border-color: var(--brand);
+    }
+    /* archive page: minimal hero */
+    .hero {
+      max-width: 1440px; margin: 0 auto;
+      padding: clamp(24px,4vw,44px) clamp(16px,4vw,48px) clamp(16px,3vw,28px);
+    }
+    .hero-prompt {
+      font-size: 0.72rem; color: var(--muted);
+      display: flex; align-items: center; gap: 8px; margin-bottom: 16px;
+    }
+    .prompt-symbol { color: var(--brand); opacity: 0.7; }
+    .prompt-date {
+      color: var(--brand); font-weight: 700;
+      border: 1px solid rgba(0,255,136,0.25); padding: 2px 10px;
+      border-radius: 2px; font-size: 0.82rem;
+    }
+    .hero-stats {
+      display: flex; gap: clamp(16px,3vw,40px); flex-wrap: wrap; align-items: baseline;
+    }
+    .h-stat { text-align: center; }
+    .h-stat-num { font-size: clamp(1.4rem,3vw,1.9rem); font-weight: 700; line-height: 1; }
+    .h-stat-num.c-total { color: var(--text); }
+    .h-stat-num.c-bull  { color: var(--brand); }
+    .h-stat-num.c-bear  { color: var(--red); }
+    .h-stat-num.c-neut  { color: var(--muted); }
+    .h-stat-label { font-size: 0.6rem; color: var(--dim); margin-top: 5px; letter-spacing: 0.1em; }
+    @media (max-width: 640px) { .exec-brief-grid { grid-template-columns: 1fr; } }
+
+    /* filters */
+    .filters {
+      max-width: 1440px; margin: 0 auto 20px;
+      padding: 0 clamp(16px,4vw,48px);
+      display: flex; gap: 8px; align-items: center; flex-wrap: wrap;
+    }
+    .filter-segment {
+      display: flex; background: var(--surface);
+      border: 1px solid var(--border); border-radius: 2px; padding: 2px; gap: 2px;
+    }
+    .filter-btn {
+      background: transparent; border: none; color: var(--muted);
+      border-radius: 2px; padding: 5px 14px;
+      font-size: 0.7rem; font-family: inherit; cursor: pointer;
+      transition: all 150ms ease; white-space: nowrap;
+    }
+    .filter-btn:hover { color: var(--text); }
+    .filter-btn.active { color: var(--bg); background: var(--text); }
+    .filter-btn.f-bull.active { color: var(--bg); background: var(--brand); }
+    .filter-btn.f-bear.active { color: var(--text); background: var(--red); }
+    .filter-btn.f-neut.active { color: var(--bg); background: rgba(255,255,255,0.5); }
+
+    /* grid */
+    .grid-wrap { max-width: 1440px; margin: 0 auto; padding: 0 clamp(16px,4vw,48px) 80px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+      gap: 10px;
+    }
+    #no-results { display: none; text-align: center; color: var(--dim); padding: 80px 20px; grid-column: 1/-1; font-size: 0.78rem; }
+    .empty { text-align: center; color: var(--dim); padding: 80px 20px; font-size: 0.78rem; }
+
+    /* cards */
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 2px; padding: 18px 20px; position: relative;
+      opacity: 0; transform: translateY(14px);
+      transition: opacity 350ms ease, transform 350ms ease, border-color 150ms ease;
+    }
+    .card.visible { opacity: 1; transform: translateY(0); }
+    .card.hidden  { display: none !important; }
+    .card:hover   { transform: translateY(-2px); transition: opacity 350ms ease, transform 80ms ease, border-color 150ms ease; }
+    .card.sent-bullish { border-left: 2px solid var(--brand); }
+    .card.sent-bearish { border-left: 2px solid var(--red); }
+    .card.sent-neutral { border-left: 2px solid rgba(255,255,255,0.12); }
+    .card.sent-bullish:hover { border-color: rgba(0,255,136,0.25); border-left-color: var(--brand); }
+    .card.sent-bearish:hover { border-color: rgba(255,68,68,0.25); border-left-color: var(--red); }
+
+    .card-thumb { margin: -18px -20px 14px; border-radius: 1px 1px 0 0; overflow: hidden; line-height: 0; }
+    .card-thumb img { width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block; }
+    .card-top {
+      display: flex; justify-content: space-between; align-items: center;
+      gap: 8px; margin-bottom: 8px;
+    }
+    .channel-name {
+      font-size: 0.63rem; font-weight: 500; color: var(--brand);
+      opacity: 0.65; letter-spacing: 0.03em;
+    }
+    .channel-name::before { content: '// '; opacity: 0.7; }
+    .badge-sent {
+      font-size: 0.6rem; font-weight: 700; letter-spacing: 0.05em;
+      padding: 2px 8px; border-radius: 2px; border: 1px solid; flex-shrink: 0;
+    }
+    .badge-sent.bullish { color: var(--brand); border-color: rgba(0,255,136,0.3); }
+    .badge-sent.bearish { color: var(--red);   border-color: rgba(255,68,68,0.3); }
+    .badge-sent.neutral { color: var(--muted); border-color: var(--border); }
+    .card-badges { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
+    .badge-promo {
+      font-size: 0.6rem; font-weight: 700; letter-spacing: 0.05em;
+      padding: 2px 8px; border-radius: 2px; border: 1px solid rgba(255,170,0,0.4);
+      color: #ffaa00;
+    }
+
+    h3 { font-size: 0.87rem; font-weight: 700; line-height: 1.55; margin-bottom: 10px; }
+    h3 a { color: var(--text); text-decoration: none; }
+    h3 a:hover { color: var(--brand); }
+
+    .tags { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 10px; }
+    .ticker {
+      font-size: 0.65rem; font-weight: 700; color: var(--brand);
+      border: 1px solid rgba(0,255,136,0.25); padding: 1px 7px; border-radius: 2px;
+    }
+    .topic {
+      font-size: 0.63rem; color: var(--muted);
+      border: 1px solid var(--border); padding: 1px 7px; border-radius: 2px;
+    }
+
+    .summary { font-size: 0.81rem; line-height: 1.82; color: rgba(255,255,255,0.75); margin-bottom: 10px; }
+    .summary b { color: var(--text); font-weight: 700; }
+
+    .points-details { margin-bottom: 10px; }
+    .points-details > summary {
+      font-size: 0.68rem; color: var(--dim); cursor: pointer;
+      display: flex; align-items: center; gap: 6px;
+      padding: 3px 0; list-style: none; user-select: none; transition: color 150ms;
+    }
+    .points-details > summary::-webkit-details-marker { display: none; }
+    .points-details > summary::before {
+      content: '›'; font-size: 1rem; display: inline-block; transition: transform 150ms ease;
+    }
+    .points-details[open] > summary::before { transform: rotate(90deg); }
+    .points-details > summary:hover { color: var(--muted); }
+    .points-count {
+      background: var(--border); padding: 0 5px; font-size: 0.6rem; border-radius: 2px;
+    }
+    .points { list-style: none; padding: 6px 0 0; }
+    .points li {
+      font-size: 0.77rem; color: var(--muted); line-height: 1.75;
+      padding-left: 16px; position: relative; margin-bottom: 2px;
+    }
+    .points li::before { content: '>'; position: absolute; left: 0; color: var(--dim); }
+
+    .card-footer {
+      display: flex; justify-content: space-between; align-items: center;
+      padding-top: 10px; border-top: 1px solid var(--border); margin-top: 8px;
+    }
+    .card-footer time { font-size: 0.62rem; color: var(--dim); }
+    .watch-btn {
+      font-size: 0.66rem; font-weight: 700; color: var(--muted);
+      text-decoration: none; padding: 4px 12px;
+      border: 1px solid var(--border); border-radius: 2px;
+      transition: all 150ms ease; font-family: inherit;
+    }
+    .watch-btn:hover { color: var(--bg); background: var(--brand); border-color: var(--brand); }
+
+    footer {
+      text-align: center; padding: 20px 16px;
+      border-top: 1px solid var(--border); font-size: 0.62rem; color: var(--dim);
+    }
+
+    @media (max-width: 640px) {
+      .tv-tape { display: none; }
+      .hero h1 { font-size: 1.7rem; }
+      .grid { grid-template-columns: 1fr; }
+      .filters { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 6px; }
+      .filters::-webkit-scrollbar { display: none; }
+    }
+    /* bg canvas */
+    #bgCanvas {
+      position: fixed; inset: 0; width: 100%; height: 100%;
+      z-index: -1; pointer-events: none;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="bgCanvas" aria-hidden="true"></canvas>
+
+  <header>
+    <div class="header-inner">
+      <a href="../index.html" class="ad-logo">
+        <span class="ad-logo__cursor"></span>
+        <span class="ad-logo__alpha">alpha</span>
+        <span class="ad-logo__digest">digest</span>
+      </a>
+      <nav>
+        <a href="../channels.html" class="nav-link">channels</a>
+        <a href='../archive/index.html' class='nav-link'>archive</a>
+      </nav>
+    </div>
+  </header>
+  <div class="tv-tape">
+    <div class="tradingview-widget-container">
+      <div class="tradingview-widget-container__widget"></div>
+      <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-ticker-tape.js" async>
+      {"symbols":[{"proName":"FOREXCOM:SPXUSD","title":"S&P 500"},{"proName":"FOREXCOM:NSXUSD","title":"Nasdaq 100"},{"description":"DJI","proName":"FOREXCOM:DJI"},{"description":"VIX","proName":"CBOE:VIX"},{"description":"USD/JPY","proName":"FX_IDC:USDJPY"},{"description":"Gold","proName":"TVC:GOLD"},{"description":"BTC","proName":"BITSTAMP:BTCUSD"}],"showSymbolLogo":false,"isTransparent":true,"displayMode":"adaptive","colorTheme":"dark","locale":"en"}
+      </script>
+    </div>
+  </div>
+
+  <section class="exec-summary">
+    <div class="exec-inner" style="--exec-accent:var(--brand)">
+      <div class="exec-header">
+        <span class="exec-label">// daily alpha brief</span>
+        <div class="exec-stats-row">
+      <span class="exec-date">2026-12-17</span>
+      <span class="exec-stat-total">28 videos</span>
+      <span class="exec-stat-bull">&#9650; 16 bullish</span>
+      <span class="exec-stat-bear">&#9660; 8 bearish</span>
+      <span class="exec-stat-neut">&#9679; 4 neutral</span>
+    </div>
+      </div>
+      <div class="exec-heatmap">
+      <div class="heatmap-titlebar">
+        <a class="heatmap-title-link" href="https://www.tradingview.com/heatmap/stock/#%7B%22dataSource%22%3A%22SPX500%22%2C%22blockSize%22%3A%22market_cap_basic%22%2C%22blockColor%22%3A%22change%22%2C%22grouping%22%3A%22sector%22%7D" target="_blank" rel="noopener">
+          // MARKET HEATMAP &mdash; S&amp;P 500 SECTORS
+          <span class="heatmap-ext-icon">&#8599;</span>
+        </a>
+      </div>
+      <div class="heatmap-body">
+        <div class="tradingview-widget-container" style="height:100%">
+          <div class="tradingview-widget-container__widget" style="height:100%"></div>
+          <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-stock-heatmap.js" async>
+          {"exchanges":[],"dataSource":"SPX500","grouping":"sector","blockSize":"market_cap_basic","blockColor":"change","locale":"en","symbolUrl":"","colorTheme":"dark","hasTopBar":false,"isDataSetEnabled":false,"isZoomEnabled":true,"hasSymbolTooltip":true,"isMonoSize":false,"width":"100%","height":"100%"}
+          </script>
+        </div>
+      </div>
+    </div>
+      <div class="exec-brief-grid">
+      <div class="exec-brief">
+        <div class="block-label">// AI BRIEF</div>
+        <p class="brief-text">本日の動画では、AI関連株の楽観的見方が多数を占め、特にNvidia (NVDA) やMicrosoft (MSFT) への買い推奨が目立ちました。一方で、Alphabet (GOOGL) やApple (AAPL) の過熱感やTesla (TSLA) の自動運転リスクが指摘され、慎重姿勢が求められます。金利上昇リスクとインフレ指標の悪化が市場全体の下落要因として警戒される中、割安と評価されたSK Hynix (SKHY) やApplovin (APP) などの長期成長銘柄が注目されています。</p>
+      </div>
+      <div class="exec-keypoints">
+        <div class="block-label">// KEY POINTS</div>
+        <ul class="keypoint-list"><li>NVDA のAIチップ需要拡大予測を受け、短期的な株価上昇を狙って買いポジションを検討する。</li><li>GOOGL のキャッシュフロー悪化と過大評価リスクを踏まえ、現時点での新規投資は控える。</li><li>SKHY と APP は2027年までのメモリ・モバイル広告市場成長を背景に割安と評価されるため、長期保有を前提にポジションを増やす。</li><li>金利上昇局面でのリスク管理として、ポートフォリオの金利感応銘柄比率を見直し、ドローダウンを50%以下に抑えるルールを徹底する。</li></ul>
+      </div>
+    </div>
+      <div class="exec-tickers exec-trending">
+      <div class="block-label">// TRENDING TICKERS &mdash; 言及急増銘柄（直近7日 vs 前7日・クリックで動画をフィルタ）</div>
+      <div class="ticker-chips"><button class="trend-chip" data-ticker="ORCL" type="button"><span class="chip-sym">ORCL</span><span class="chip-count">&times;6</span><span class="chip-badge-spike">&#9650; +500%</span></button><button class="trend-chip" data-ticker="ADBE" type="button"><span class="chip-sym">ADBE</span><span class="chip-count">&times;6</span><span class="chip-badge-spike">&#9650; +500%</span></button><button class="trend-chip" data-ticker="PLTR" type="button"><span class="chip-sym">PLTR</span><span class="chip-count">&times;10</span><span class="chip-badge-spike">&#9650; +400%</span></button><button class="trend-chip" data-ticker="SNOW" type="button"><span class="chip-sym">SNOW</span><span class="chip-count">&times;3</span><span class="chip-badge-spike">&#9650; +200%</span></button><button class="trend-chip" data-ticker="ANT" type="button"><span class="chip-sym">ANT</span><span class="chip-count">&times;3</span><span class="chip-badge-spike">&#9650; +200%</span></button><button class="trend-chip" data-ticker="META" type="button"><span class="chip-sym">META</span><span class="chip-count">&times;5</span><span class="chip-badge-spike">&#9650; +150%</span></button><button class="trend-chip" data-ticker="AVGO" type="button"><span class="chip-sym">AVGO</span><span class="chip-count">&times;6</span><span class="chip-badge-spike">&#9650; +100%</span></button><button class="trend-chip" data-ticker="HIMS" type="button"><span class="chip-sym">HIMS</span><span class="chip-count">&times;6</span><span class="chip-badge-new">NEW</span></button></div>
+    </div>
+      <div class="exec-tickers">
+      <div class="block-label">// TOP TICKERS &mdash; 本日の動画で言及された銘柄（&times;N = 本日の言及本数）</div>
+      <div class="ticker-chips"><a class="ticker-chip" href="../ticker/NVDA.html"><span class="chip-sym">NVDA</span><span class="chip-count">&times;7</span><span class="chip-price">$nan</span><span class="chip-chg-dn">&#9660; nan%</span></a><a class="ticker-chip" href="../ticker/AMZN.html"><span class="chip-sym">AMZN</span><span class="chip-count">&times;4</span><span class="chip-price">$nan</span><span class="chip-chg-dn">&#9660; nan%</span></a><a class="ticker-chip" href="../ticker/AMD.html"><span class="chip-sym">AMD</span><span class="chip-count">&times;2</span><span class="chip-price">$nan</span><span class="chip-chg-dn">&#9660; nan%</span></a><a class="ticker-chip" href="../ticker/ORCL.html"><span class="chip-sym">ORCL</span><span class="chip-count">&times;2</span><span class="chip-price">$nan</span><span class="chip-chg-dn">&#9660; nan%</span><span class="chip-badge-spike">&#9650; +500%</span></a><a class="ticker-chip" href="../ticker/TSLA.html"><span class="chip-sym">TSLA</span><span class="chip-count">&times;2</span><span class="chip-price">$nan</span><span class="chip-chg-dn">&#9660; nan%</span></a><a class="ticker-chip" href="../ticker/GOOGL.html"><span class="chip-sym">GOOGL</span><span class="chip-count">&times;2</span><span class="chip-price">$nan</span><span class="chip-chg-dn">&#9660; nan%</span></a><a class="ticker-chip" href="../ticker/PLTR.html"><span class="chip-sym">PLTR</span><span class="chip-count">&times;2</span><span class="chip-price">$nan</span><span class="chip-chg-dn">&#9660; nan%</span><span class="chip-badge-spike">&#9650; +400%</span></a><a class="ticker-chip" href="../ticker/MU.html"><span class="chip-sym">MU</span><span class="chip-count">&times;1</span><span class="chip-price">$nan</span><span class="chip-chg-dn">&#9660; nan%</span></a><a class="ticker-chip" href="../ticker/APP.html"><span class="chip-sym">APP</span><span class="chip-count">&times;1</span><span class="chip-price">$nan</span><span class="chip-chg-dn">&#9660; nan%</span></a><a class="ticker-chip" href="../ticker/USO.html"><span class="chip-sym">USO</span><span class="chip-count">&times;1</span><span class="chip-price">$nan</span><span class="chip-chg-dn">&#9660; nan%</span></a></div>
+    </div>
+    </div>
+  </section>
+
+  <div class="filters">
+    <div class="filter-segment">
+      <button class="filter-btn active" data-filter="all">all</button>
+      <button class="filter-btn f-bull" data-filter="bullish">▲ bullish</button>
+      <button class="filter-btn f-bear" data-filter="bearish">▼ bearish</button>
+      <button class="filter-btn f-neut" data-filter="neutral">● neutral</button>
+    </div>
+  </div>
+
+  <div class="grid-wrap">
+    <div class="grid" id="grid">
+      <article class="card sent-bullish" data-sentiment="bullish" data-tickers="AMZN">
+  <div class="card-thumb"><a href="https://www.youtube.com/watch?v=qpac5i0hjGo" target="_blank" rel="noopener"><img src="https://img.youtube.com/vi/qpac5i0hjGo/mqdefault.jpg" alt="" loading="lazy" onerror="this.closest('.card-thumb').style.display='none'"></a></div>
+  <div class="card-top">
+    <span class="channel-name">Parkev's Picks</span>
+    <span class="card-badges"><span class="badge-sent bullish">▲ bullish</span></span>
+  </div>
+  <h3><a href="https://www.youtube.com/watch?v=qpac5i0hjGo" target="_blank" rel="noopener">My Amazon Stock Prediction for 2027 | AMZN Stock Price Prediction</a></h3>
+  <div class="tags"><a class="ticker" href="../ticker/AMZN.html">AMZN</a><span class="topic">個別銘柄分析</span><span class="topic">マクロ経済</span><span class="topic">決算分析</span></div>
+  <p class="summary"><b>AMZN</b>は2027年までに売上とクラウド事業の拡大が続き、利益率が改善すると予測される。AIと物流自動化への投資が競争優位を強化し、株価は現在水準から大幅上昇余地があると判断する。目標株価は2027年までに約<b>AMZN</b> 250ドルと設定する。</p>
+  <details class="points-details"><summary>key points <span class="points-count">4</span></summary><ul class="points"><li>AIと機械学習サービスの需要増加が <b>AMZN</b> のAWS収益を加速させる。</li><li>物流ネットワークの自動化とロボティクス投資がコスト削減と配送速度向上を実現する。</li><li>2024年度の売上成長率は20%超と予想され、2027年までに市場シェアが拡大する見込み。</li><li>現在の株価は割安評価で、PERが業界平均を下回っている。</li></ul></details>
+  <div class="card-footer">
+    <time>2026-12-16 21:45 JST</time>
+    <a class="watch-btn" href="https://www.youtube.com/watch?v=qpac5i0hjGo" target="_blank" rel="noopener">watch ↗</a>
+  </div>
+</article>
+<article class="card sent-bullish" data-sentiment="bullish" data-tickers="MU NVDA AMD">
+  <div class="card-thumb"><a href="https://www.youtube.com/watch?v=EGO5rZ9tP-s" target="_blank" rel="noopener"><img src="https://img.youtube.com/vi/EGO5rZ9tP-s/mqdefault.jpg" alt="" loading="lazy" onerror="this.closest('.card-thumb').style.display='none'"></a></div>
+  <div class="card-top">
+    <span class="channel-name">Everything Money</span>
+    <span class="card-badges"><span class="badge-sent bullish">▲ bullish</span></span>
+  </div>
+  <h3><a href="https://www.youtube.com/watch?v=EGO5rZ9tP-s" target="_blank" rel="noopener">The Stock Market Is Bouncing Back... (Here’s Why)</a></h3>
+  <div class="tags"><a class="ticker" href="../ticker/MU.html">MU</a><a class="ticker" href="../ticker/NVDA.html">NVDA</a><a class="ticker" href="../ticker/AMD.html">AMD</a><span class="topic">個別銘柄分析</span><span class="topic">市場見通し</span><span class="topic">マクロ経済</span></div>
+  <p class="summary"><b>MU</b>は約6%上昇しチップ株が回復基調にある。<b>NVDA</b>は新たな報道にも関わらず価格を維持し、投資家は事実上無視している。<b>AMD</b>はEverything Moneyのフル分析で長期的な買い候補として評価された。</p>
+  <details class="points-details"><summary>key points <span class="points-count">5</span></summary><ul class="points"><li>テクノロジー株が市場全体を押し上げており、特にチップ関連銘柄がリバウンドしている。</li><li><b>MU</b>は約6%の上昇を示し、短期的な勢いが強い。</li><li><b>NVDA</b>はネガティブな報道があっても価格が安定しており、投資家の信頼が続いている。</li><li>住宅建設業のセンチメントが15年ぶりの低水準に落ち込み、住宅市場への影響が懸念される。</li><li><b>AMD</b>はバリュエーションと成長見通しから長期的な買い機会と判断された。</li></ul></details>
+  <div class="card-footer">
+    <time>2026-12-17 06:31 JST</time>
+    <a class="watch-btn" href="https://www.youtube.com/watch?v=EGO5rZ9tP-s" target="_blank" rel="noopener">watch ↗</a>
+  </div>
+</article>
+<article class="card sent-bullish" data-sentiment="bullish" data-tickers="NVDA ORCL AMZN">
+  <div class="card-thumb"><a href="https://www.youtube.com/watch?v=MrpvrUPv34A" target="_blank" rel="noopener"><img src="https://img.youtube.com/vi/MrpvrUPv34A/mqdefault.jpg" alt="" loading="lazy" onerror="this.closest('.card-thumb').style.display='none'"></a></div>
+  <div class="card-top">
+    <span class="channel-name">Parkev's Picks</span>
+    <span class="card-badges"><span class="badge-sent bullish">▲ bullish</span></span>
+  </div>
+  <h3><a href="https://www.youtube.com/watch?v=MrpvrUPv34A" target="_blank" rel="noopener">Huge News for Nvidia Stock Investors | NVDA Stock Analysis | ORCL, AMZN</a></h3>
+  <div class="tags"><a class="ticker" href="../ticker/NVDA.html">NVDA</a><a class="ticker" href="../ticker/ORCL.html">ORCL</a><a class="ticker" href="../ticker/AMZN.html">AMZN</a><span class="topic">個別銘柄分析</span><span class="topic">決算分析</span><span class="topic">テクニカル分析</span></div>
+  <p class="summary"><b>NVDA</b> に対する大きなニュースが発表され、同社のAIチップ需要拡大と売上成長が加速すると予測されるため、今後数ヶ月で株価が上昇する可能性が高いと評価しています。<b>ORCL</b> と <b>AMZN</b> については、現時点で特段の新たな材料はなく、短期的な価格変動は限定的と判断しています。</p>
+  <details class="points-details"><summary>key points <span class="points-count">5</span></summary><ul class="points"><li>AI関連需要の急増により <b>NVDA</b> のデータセンター向けGPU出荷が前年同期比で大幅増加。</li><li>同社の2024年第1四半期決算で売上高と利益率が市場予想を上回り、成長率が加速。</li><li>テクニカル的に <b>NVDA</b> は200日移動平均線を上回り、上昇トレンドが継続中。</li><li><b>ORCL</b> はクラウドサービスのシェア拡大が緩やかで、現状はニュートラルな見通し。</li><li><b>AMZN</b> はeコマースとAWSの成長が安定しているが、短期的な株価刺激材料は限定的。</li></ul></details>
+  <div class="card-footer">
+    <time>2026-12-17 03:27 JST</time>
+    <a class="watch-btn" href="https://www.youtube.com/watch?v=MrpvrUPv34A" target="_blank" rel="noopener">watch ↗</a>
+  </div>
+</article>
+<article class="card sent-bearish" data-sentiment="bearish" data-tickers="TSLA">
+  <div class="card-thumb"><a href="https://www.youtube.com/watch?v=IqeNYz6nAaU" target="_blank" rel="noopener"><img src="https://img.youtube.com/vi/IqeNYz6nAaU/mqdefault.jpg" alt="" loading="lazy" onerror="this.closest('.card-thumb').style.display='none'"></a></div>
+  <div class="card-top">
+    <span class="channel-name">Wolf of Dubai</span>
+    <span class="card-badges"><span class="badge-sent bearish">▼ bearish</span></span>
+  </div>
+  <h3><a href="https://www.youtube.com/watch?v=IqeNYz6nAaU" target="_blank" rel="noopener">Why Elon Musk thinks self-driving cars will make traffic worse</a></h3>
+  <div class="tags"><a class="ticker" href="../ticker/TSLA.html">TSLA</a><span class="topic">個別銘柄分析</span><span class="topic">マクロ経済</span><span class="topic">市場見通し</span></div>
+  <p class="summary"><b>TSLA</b>の自動運転車が交通渋滞を悪化させる可能性があるとの見解は、需要増加による道路容量逼迫を示唆し、同社の自動運転関連収益の成長リスクを高めると解釈できる。結果として、短期的には <b>TSLA</b> の株価に下押し圧力がかかる可能性がある。</p>
+  <details class="points-details"><summary>key points <span class="points-count">3</span></summary><ul class="points"><li>自動運転車がドライバーの疲労やストレスを除去し、通勤が快適になることで利用頻度が上昇すると予測される。</li><li>利用頻度の増加は都市部の道路混雑をさらに悪化させ、交通インフラへの投資需要が高まるが、同時に自動運転車の需要が供給を上回るリスクがある。</li><li>このシナリオは <b>TSLA</b> の自動運転サービス収益の予想を下方修正する要因となり得る。</li></ul></details>
+  <div class="card-footer">
+    <time>2026-12-17 02:11 JST</time>
+    <a class="watch-btn" href="https://www.youtube.com/watch?v=IqeNYz6nAaU" target="_blank" rel="noopener">watch ↗</a>
+  </div>
+</article>
+<article class="card sent-bullish" data-sentiment="bullish" data-tickers="APP">
+  <div class="card-thumb"><a href="https://www.youtube.com/watch?v=QBthxMBAd84" target="_blank" rel="noopener"><img src="https://img.youtube.com/vi/QBthxMBAd84/mqdefault.jpg" alt="" loading="lazy" onerror="this.closest('.card-thumb').style.display='none'"></a></div>
+  <div class="card-top">
+    <span class="channel-name">Parkev's Picks</span>
+    <span class="card-badges"><span class="badge-sent bullish">▲ bullish</span></span>
+  </div>
+  <h3><a href="https://www.youtube.com/watch?v=QBthxMBAd84" target="_blank" rel="noopener">Should Investors Buy Applovin Stock Before 2027?</a></h3>
+  <div class="tags"><a class="ticker" href="../ticker/APP.html">APP</a><span class="topic">個別銘柄分析</span><span class="topic">決算分析</span><span class="topic">市場見通し</span></div>
+  <p class="summary"><b>Applovin</b> (APP) は2027年までにモバイル広告市場の成長とAI駆動のアプリインストール効率向上で収益が大幅に拡大すると予測され、現在のバリュエーションは割安であるため、今が買いのタイミングと考えられる。</p>
+  <details class="points-details"><summary>key points <span class="points-count">4</span></summary><ul class="points"><li>モバイル広告支出は年率10%以上で成長し、<b>Applovin</b> はその主要プレイヤーでシェア拡大が期待できる。</li><li>同社のAIベースの広告配信プラットフォームはインストール単価を低減し、利益率を向上させている。</li><li>2024年度の売上は前年同期比30%増で、2025‑2027年の予想成長率は20%超と楽観的。</li><li>現在の株価は予想PER 15倍程度で、同業他社平均の20倍を下回っているため割安と判断できる。</li></ul></details>
+  <div class="card-footer">
+    <time>2026-12-17 01:45 JST</time>
+    <a class="watch-btn" href="https://www.youtube.com/watch?v=QBthxMBAd84" target="_blank" rel="noopener">watch ↗</a>
+  </div>
+</article>
+<article class="card sent-bearish" data-sentiment="bearish" data-tickers="USO GME NVDA AMZN">
+  <div class="card-thumb"><a href="https://www.youtube.com/watch?v=DmJdFAzN4u0" target="_blank" rel="noopener"><img src="https://img.youtube.com/vi/DmJdFAzN4u0/mqdefault.jpg" alt="" loading="lazy" onerror="this.closest('.card-thumb').style.display='none'"></a></div>
+  <div class="card-top">
+    <span class="channel-name">Sven Carlin</span>
+    <span class="card-badges"><span class="badge-sent bearish">▼ bearish</span></span>
+  </div>
+  <h3><a href="https://www.youtube.com/watch?v=DmJdFAzN4u0" target="_blank" rel="noopener">Michael Burry Deep Dive - Strategy, Stocks, Short - Good for you?</a></h3>
+  <div class="tags"><a class="ticker" href="../ticker/USO.html">USO</a><a class="ticker" href="../ticker/GME.html">GME</a><a class="ticker" href="../ticker/NVDA.html">NVDA</a><a class="ticker" href="../ticker/AMZN.html">AMZN</a><span class="topic">個別銘柄分析</span><span class="topic">投資戦略</span><span class="topic">マクロ経済</span></div>
+  <p class="summary">動画では、<b>Michael Burry</b> が現在注目している銘柄として、<b>USO</b>（米国原油ETF）と<b>GME</b>（GameStop）を強気で推奨し、特に原油価格上昇リスクを背景に<b>USO</b> が割安と評価しています。一方、<b>NVDA</b>（Nvidia）や<b>AMZN</b>（Amazon）に対しては過熱感があるとして弱気の見解を示し、ショートポジションを検討すべきと述べています。</p>
+  <details class="points-details"><summary>key points <span class="points-count">4</span></summary><ul class="points"><li>原油価格上昇期待から<b>USO</b> が割安であり、長期的な買い場と判断。</li><li><b>GME</b> は市場の過小評価が続いており、リターンが期待できる。</li><li><b>NVDA</b> は評価が過大であり、株価調整リスクが高い。</li><li><b>AMZN</b> の成長率が鈍化しており、短期的に下落圧力がかかる可能性がある。</li></ul></details>
+  <div class="card-footer">
+    <time>2026-12-17 01:30 JST</time>
+    <a class="watch-btn" href="https://www.youtube.com/watch?v=DmJdFAzN4u0" target="_blank" rel="noopener">watch ↗</a>
+  </div>
+</article>
+<article class="card sent-bullish" data-sentiment="bullish" data-tickers="PANW">
+  <div class="card-thumb"><a href="https://www.youtube.com/watch?v=wh36p_CisDY" target="_blank" rel="noopener"><img src="https://img.youtube.com/vi/wh36p_CisDY/mqdefault.jpg" alt="" loading="lazy" onerror="this.closest('.card-thumb').style.display='none'"></a></div>
+  <div class="card-top">
+    <span class="channel-name">Parkev's Picks</span>
+    <span class="card-badges"><span class="badge-sent bullish">▲ bullish</span></span>
+  </div>
+  <h3><a href="https://www.youtube.com/watch?v=wh36p_CisDY" target="_blank" rel="noopener">Should You Buy Palo Alto Stock Before 2027? | PANW Stock Analysis</a></h3>
+  <div class="tags"><a class="ticker" href="../ticker/PANW.html">PANW</a><span class="topic">個別銘柄分析</span><span class="topic">決算分析</span><span class="topic">市場見通し</span></div>
+  <p class="summary"><b>PANW</b>はサイバーセキュリティ需要の長期的成長と新製品パイプラインに支えられ、2027年までに売上と利益が大幅に拡大すると予測されるため、現在の株価は割安であり買いのタイミングと考える。</p>
+  <details class="points-details"><summary>key points <span class="points-count">4</span></summary><ul class="points"><li>サイバーセキュリティ市場は年率10%以上で成長し、<b>PANW</b>は主要顧客基盤と高いリテンション率を保持している。</li><li>同社の新製品群（クラウドネイティブ防御プラットフォーム等）が2025年以降に売上比率を30%まで引き上げる見込み。</li><li>現在のPERは約20倍で、同業他社平均の25倍を下回っており、バリュエーション的に割安と判断できる。</li><li>目標株価は2027年末までに$250と設定し、現在価格$180付近がエントリーポイントとされる。</li></ul></details>
+  <div class="card-footer">
+    <time>2026-12-17 00:45 JST</time>
+    <a class="watch-btn" href="https://www.youtube.com/watch?v=wh36p_CisDY" target="_blank" rel="noopener">watch ↗</a>
+  </div>
+</article>
+<article class="card sent-bearish" data-sentiment="bearish" data-tickers="GOOGL">
+  <div class="card-thumb"><a href="https://www.youtube.com/watch?v=YLPogbrIuOg" target="_blank" rel="noopener"><img src="https://img.youtube.com/vi/YLPogbrIuOg/mqdefault.jpg" alt="" loading="lazy" onerror="this.closest('.card-thumb').style.display='none'"></a></div>
+  <div class="card-top">
+    <span class="channel-name">Rick Orford</span>
+    <span class="card-badges"><span class="badge-sent bearish">▼ bearish</span></span>
+  </div>
+  <h3><a href="https://www.youtube.com/watch?v=YLPogbrIuOg" target="_blank" rel="noopener">Alphabet Stock Alert: $561B Backlog, Negative Cash Flow</a></h3>
+  <div class="tags"><a class="ticker" href="../ticker/GOOGL.html">GOOGL</a><span class="topic">個別銘柄分析</span><span class="topic">決算分析</span><span class="topic">バリュエーション</span></div>
+  <p class="summary"><b>Alphabet</b>（<b>GOOGL</b>）はGoogle Cloudの$561Bのバックログがあるものの、直近四半期で$9.1Bのフリーキャッシュフローがマイナスとなり、資本支出がキャッシュを圧迫している。著者はSimply Wall Streetと自身のDCFを比較し、評価額が大きく乖離していることを指摘し、現在の株価は$372を上回っているため、これ以上は買わないと結論付けている。</p>
+  <details class="points-details"><summary>key points <span class="points-count">4</span></summary><ul class="points"><li>Google Cloudの$561Bのバックログは大きな需要を示すが、同時にフリーキャッシュフローが$9.1Bの赤字で資金繰りリスクがある。</li><li>資本支出の増加がキャッシュフローを圧迫し、短期的な財務健全性に懸念が残る。</li><li>Simply Wall Streetの将来キャッシュフロー評価と著者独自のDCFが大きく異なり、最大支払価格は$372と算出された。</li><li>現在の株価がこの上限を超えているため、著者は追加投資を控えるべきと判断している。</li></ul></details>
+  <div class="card-footer">
+    <time>2026-12-17 00:00 JST</time>
+    <a class="watch-btn" href="https://www.youtube.com/watch?v=YLPogbrIuOg" target="_blank" rel="noopener">watch ↗</a>
+  </div>
+</article>
+<article class="card sent-bullish" data-sentiment="bullish" data-tickers="SKHY">
+  <div class="card-thumb"><a href="https://www.youtube.com/watch?v=JR5HwJCgiWI" target="_blank" rel="noopener"><img src="https://img.youtube.com/vi/JR5HwJCgiWI/mqdefault.jpg" alt="" loading="lazy" onerror="this.closest('.card-thumb').style.display='none'"></a></div>
+  <div class="card-top">
+    <span class="channel-name">Parkev's Picks</span>
+    <span class="card-badges"><span class="badge-sent bullish">▲ bullish</span></span>
+  </div>
+  <h3><a href="https://www.youtube.com/watch?v=JR5HwJCgiWI" target="_blank" rel="noopener">Revealed! My SK Hynix Stock Price Target for 2027 | SKHY Stock Prediction</a></h3>
+  <div class="tags"><a class="ticker" href="../ticker/SKHY.html">SKHY</a><span class="topic">個別銘柄分析</span><span class="topic">マクロ経済</span><span class="topic">決算分析</span></div>
+  <p class="summary"><b>SKHY</b>は2027年までにメモリ需要の長期的拡大と先進パッケージ技術のリーダーシップが追い風となり、株価は大幅上昇すると予測しています。現在の評価は割安で、目標株価は2027年に約<b>120,000</b> KRWと設定しています。</p>
+  <details class="points-details"><summary>key points <span class="points-count">5</span></summary><ul class="points"><li>世界的なデータセンターとAIチップ需要の増加がDRAM・NANDの長期的供給不足を招く。</li><li>SK Hynixは先進的なHBM（High Bandwidth Memory）と3Dパッケージ技術で競合優位性を確保。</li><li>2024年度の売上高は前年同期比20%増で、利益率も改善傾向にある。</li><li>株価は現在のPERが業界平均を下回っており、割安感がある。</li><li>2027年までに目標株価は約<b>120,000</b> KRWとし、年平均成長率は約15%を見込む。</li></ul></details>
+  <div class="card-footer">
+    <time>2026-12-16 23:45 JST</time>
+    <a class="watch-btn" href="https://www.youtube.com/watch?v=JR5HwJCgiWI" target="_blank" rel="noopener">watch ↗</a>
+  </div>
+</article>
+<article class="card sent-neutral" data-sentiment="neutral" data-tickers="">
+  <div class="card-thumb"><a href="https://www.youtube.com/watch?v=kc9u2AM-BZo" target="_blank" rel="noopener"><img src="https://img.youtube.com/vi/kc9u2AM-BZo/mqdefault.jpg" alt="" loading="lazy" onerror="this.closest('.card-thumb').style.display='none'"></a></div>
+  <div class="card-top">
+    <span class="channel-name">Felix & Friends</span>
+    <span class="card-badges"><span class="badge-sent neutral">● neutral</span></span>
+  </div>
+  <h3><a href="https://www.youtube.com/watch?v=kc9u2AM-BZo" target="_blank" rel="noopener">What The Dollar And Gold Did After The Last Two Crashes</a></h3>
+  <div class="tags"><span class="topic">マクロ経済</span><span class="topic">投資戦略</span><span class="topic">市場見通し</span></div>
+  <p class="summary">過去2回の株式クラッシュ後、<b>Gold</b> と <b>US Dollar</b> の動きを分析し、金はリスクオフ局面で最初に下落しやすく、ドルは流動性危機時に急上昇することを指摘。テクノロジー株は金利引き下げだけでは即座に回復せず、金利上昇局面では更なる下落リスクがあると説明。投資家はパニック時にポジションを縮小し、50% のドローダウンを回避するリスク管理ルールを守るべきだと提案。</p>
+  <details class="points-details"><summary>key points <span class="points-count">4</span></summary><ul class="points"><li>金はマージンコールや強制売却が先行するため、株式市場の下落局面で最初に価格が下がる。</li><li>米ドルは流動性危機時に急上昇し、金と同時に上昇することがある。</li><li>テクノロジー株は金利引き下げだけで即座に回復せず、金利上昇局面でさらなる下落リスクがある。</li><li>パニック時はポジション規模を縮小し、最大50% のドローダウンを防ぐリスク管理ルールを遵守すべき。</li></ul></details>
+  <div class="card-footer">
+    <time>2026-12-16 23:00 JST</time>
+    <a class="watch-btn" href="https://www.youtube.com/watch?v=kc9u2AM-BZo" target="_blank" rel="noopener">watch ↗</a>
+  </div>
+</article>
+<article class="card sent-bullish" data-sentiment="bullish" data-tickers="ORCL">
+  <div class="card-thumb"><a href="https://www.youtube.com/watch?v=O51F6aULF6w" target="_blank" rel="noopener"><img src="https://img.youtube.com/vi/O51F6aULF6w/mqdefault.jpg" alt="" loading="lazy" onerror="this.closest('.card-thumb').style.display='none'"></a></div>
+  <div class="card-top">
+    <span class="channel-name">Parkev's Picks</span>
+    <span class="card-badges"><span class="badge-sent bullish">▲ bullish</span></span>
+  </div>
+  <h3><a href="https://www.youtube.com/watch?v=O51F6aULF6w" target="_blank" rel="noopener">Should You Buy Oracle Stock After the Spectacular Investor Update? | ORCL Stock Analysis</a></h3>
+  <div class="tags"><a class="ticker" href="../ticker/ORCL.html">ORCL</a><span class="topic">個別銘柄分析</span><span class="topic">決算分析</span><span class="topic">マクロ経済</span></div>
+  <p class="summary"><b>ORCL</b>は最新の投資家向けアップデートで売上と利益が予想を上回り、AI関連サービスへの投資が加速している点が評価できる。バリュエーションは依然として割安で、配当と自社株買いが株主還元を強化している。これらの要因から、現在の株価は買い場と判断でき、目標価格は約130ドルと見ている。</p>
+  <details class="points-details"><summary>key points <span class="points-count">4</span></summary><ul class="points"><li>最新決算で売上・利益が予想上回り、成長が加速している。</li><li>AI・クラウド分野への投資が今後の収益源になると評価。</li><li>配当利回りと自社株買いが株主還元を強化し、株価支援になる。</li><li>PERやEV/EBITDAが同業他社と比較して割安水準にある。</li></ul></details>
+  <div class="card-footer">
+    <time>2026-12-16 22:45 JST</time>
+    <a class="watch-btn" href="https://www.youtube.com/watch?v=O51F6aULF6w" target="_blank" rel="noopener">watch ↗</a>
+  </div>
+</article>
+<article class="card sent-bullish" data-sentiment="bullish" data-tickers="NVDA">
+  <div class="card-thumb"><a href="https://www.youtube.com/watch?v=wZGnoMPq8jM" target="_blank" rel="noopener"><img src="https://img.youtube.com/vi/wZGnoMPq8jM/mqdefault.jpg" alt="" loading="lazy" onerror="this.closest('.card-thumb').style.display='none'"></a></div>
+  <div class="card-top">
+    <span class="channel-name">Jerry Romine</span>
+    <span class="card-badges"><span class="badge-sent bullish">▲ bullish</span></span>
+  </div>
+  <h3><a href="https://www.youtube.com/watch?v=wZGnoMPq8jM" target="_blank" rel="noopener">Nvidia Crashed 49%❗Once-in-a-Lifetime Opportunity or Trap❓</a></h3>
+  <div class="tags"><a class="ticker" href="../ticker/NVDA.html">NVDA</a><span class="topic">個別銘柄分析</span><span class="topic">決算分析</span><span class="topic">投資戦略</span></div>
+  <p class="summary"><b>NVDA</b>は株価が49%下落し、トレーリング利益倍率が13.3倍にまで低下したが、売上は前年同期比で2倍以上、フリーキャッシュフローは1490億ドルと堅調である。リース中心のビジネスモデルへのシフトは短期的なキャッシュフローを圧迫するものの、長期的な顧客契約額は1180億ドルと大きな裏付けがある。これらのファンダメンタルを踏まえ、著者は現在の価格を「割安」と見なし、12か月の目標価格は124ドルと設定している。</p>
+  <details class="points-details"><summary>key points <span class="points-count">4</span></summary><ul class="points"><li>株価急落後のバリュエーションは13.3倍と過去平均を大きく下回り、割安感がある。</li><li>四半期売上は前年同期比で2倍以上に伸び、フリーキャッシュフローは1490億ドルと強固。</li><li>リースモデルへの移行で即時キャッシュフローは減少するが、顧客リース保証額は1180億ドル、未回収請求は810億ドルと長期的な収益が見込める。</li><li>著者は12か月の価格目標を124ドルとし、ベア・ベース・ブルのシナリオを提示している。</li></ul></details>
+  <div class="card-footer">
+    <time>2026-12-16 22:04 JST</time>
+    <a class="watch-btn" href="https://www.youtube.com/watch?v=wZGnoMPq8jM" target="_blank" rel="noopener">watch ↗</a>
+  </div>
+</article>
+<article class="card sent-bearish" data-sentiment="bearish" data-tickers="AAPL GOOGL">
+  <div class="card-thumb"><a href="https://www.youtube.com/watch?v=qq1qQO8TEKE" target="_blank" rel="noopener"><img src="https://img.youtube.com/vi/qq1qQO8TEKE/mqdefault.jpg" alt="" loading="lazy" onerror="this.closest('.card-thumb').style.display='none'"></a></div>
+  <div class="card-top">
+    <span class="channel-name">Asymmetric Investing</span>
+    <span class="card-badges"><span class="badge-sent bearish">▼ bearish</span></span>
+  </div>
+  <h3><a href="https://www.youtube.com/watch?v=qq1qQO8TEKE" target="_blank" rel="noopener">Apple & Google Need to DESTROY Their Business -- Who Will Do It?</a></h3>
+  <div class="tags"><a class="ticker" href="../ticker/AAPL.html">AAPL</a><a class="ticker" href="../ticker/GOOGL.html">GOOGL</a><span class="topic">個別銘柄分析</span><span class="topic">投資戦略</span><span class="topic">市場見通し</span></div>
+  <p class="summary"><b>AAPL</b> と <b>GOOGL</b> はイノベーターズ・ジレンマに直面しており、既存事業の保護に注力しすぎると成長が阻害され、長期的な支配力が脅かされる可能性がある。AI へのシフトや新たなインターフェースへの投資が遅れると、破壊的競合にシェアを奪われるリスクが高まる。したがって、現在の株価は過大評価されており、投資家はエクスポージャーを見直すべきである。</p>
+  <details class="points-details"><summary>key points <span class="points-count">4</span></summary><ul class="points"><li>既存のキャッシュカウ事業を守るためのコストが増大し、イノベーションへの資源配分が制限されている。</li><li>Google の AI 戦略は遅れが目立ち、収益化モデルが不透明なため、成長見通しに不確実性がある。</li><li>Apple はハードウェア中心のエコシステムからソフトウェア・サービスへの転換が遅れ、次世代コンピューティングインターフェースでのリーダーシップが揺らいでいる。</li><li>これらの構造的課題は、破壊的スタートアップや新興テクノロジー企業に対する脆弱性を高め、株価の下落リスクを示唆する。</li></ul></details>
+  <div class="card-footer">
+    <time>2026-12-16 20:00 JST</time>
+    <a class="watch-btn" href="https://www.youtube.com/watch?v=qq1qQO8TEKE" target="_blank" rel="noopener">watch ↗</a>
+  </div>
+</article>
+<article class="card sent-bullish" data-sentiment="bullish" data-tickers="BMNR">
+  <div class="card-thumb"><a href="https://www.youtube.com/watch?v=YPJ9A-h6MaQ" target="_blank" rel="noopener"><img src="https://img.youtube.com/vi/YPJ9A-h6MaQ/mqdefault.jpg" alt="" loading="lazy" onerror="this.closest('.card-thumb').style.display='none'"></a></div>
+  <div class="card-top">
+    <span class="channel-name">Wolf of Dubai</span>
+    <span class="card-badges"><span class="badge-sent bullish">▲ bullish</span></span>
+  </div>
+  <h3><a href="https://www.youtube.com/watch?v=YPJ9A-h6MaQ" target="_blank" rel="noopener">$BMNR CRASH to $7.50 Once in a Lifetime</a></h3>
+  <div class="tags"><a class="ticker" href="../ticker/BMNR.html">BMNR</a><span class="topic">個別銘柄分析</span><span class="topic">テクニカル分析</span><span class="topic">マクロ経済</span></div>
+  <p class="summary"><b>BMNR</b> は現在過小評価されており、株価が $7.50 まで下落した後に大幅リバウンドが期待できると主張しています。テクニカル的にサポートライン付近で買いが入りやすく、マクロ的にビットコイン関連需要が回復することで上昇余地があるとしています。目標価格は $7.50 付近の底値からの回復を前提に設定しています。</p>
+  <details class="points-details"><summary>key points <span class="points-count">3</span></summary><ul class="points"><li>現在の株価は過小評価されており、底値圏での買いが有利。</li><li>テクニカル指標が底打ちシグナルを示しており、上昇トレンドへの転換が期待できる。</li><li>ビットコイン価格の回復と関連マイニング需要の増加が株価上昇のファンダメンタル要因となる。</li></ul></details>
+  <div class="card-footer">
+    <time>2026-12-16 07:59 JST</time>
+    <a class="watch-btn" href="https://www.youtube.com/watch?v=YPJ9A-h6MaQ" target="_blank" rel="noopener">watch ↗</a>
+  </div>
+</article>
+<article class="card sent-bearish" data-sentiment="bearish" data-tickers="UBER">
+  <div class="card-thumb"><a href="https://www.youtube.com/watch?v=vVOPr2OzGqE" target="_blank" rel="noopener"><img src="https://img.youtube.com/vi/vVOPr2OzGqE/mqdefault.jpg" alt="" loading="lazy" onerror="this.closest('.card-thumb').style.display='none'"></a></div>
+  <div class="card-top">
+    <span class="channel-name">Everything Money</span>
+    <span class="card-badges"><span class="badge-sent bearish">▼ bearish</span></span>
+  </div>
+  <h3><a href="https://www.youtube.com/watch?v=vVOPr2OzGqE" target="_blank" rel="noopener">The Stock Market Is Falling Again... (Here’s Why)</a></h3>
+  <div class="tags"><a class="ticker" href="../ticker/UBER.html">UBER</a><span class="topic">マクロ経済</span><span class="topic">個別銘柄分析</span><span class="topic">市場見通し</span></div>
+  <p class="summary">インフレ指標が予想を上回り、金利上昇リスクが高まっているため株式市場は下落局面に入る可能性が高いと指摘しています。JPMorganは株価が20%下落するリスクを警告しています。一方、<b>UBER</b>は52週間安値に達しており、同社の実質価値が過小評価されている可能性があるため、買い機会と見なしています。</p>
+  <details class="points-details"><summary>key points <span class="points-count">3</span></summary><ul class="points"><li>PPIが予想を大幅に上回り、インフレが依然として高止まりしていることが金利上昇と株価下落の要因になる。</li><li>JPMorganは株式市場全体で最大20%の下落リスクを警告している。</li><li>株価が52週安値の<b>UBER</b>はバリュエーションが割安であり、長期的な投資機会と評価されている。</li></ul></details>
+  <div class="card-footer">
+    <time>2026-12-16 06:12 JST</time>
+    <a class="watch-btn" href="https://www.youtube.com/watch?v=vVOPr2OzGqE" target="_blank" rel="noopener">watch ↗</a>
+  </div>
+</article>
+<article class="card sent-bullish" data-sentiment="bullish" data-tickers="MSFT ADBE SNOW PLTR SHOP">
+  <div class="card-thumb"><a href="https://www.youtube.com/watch?v=LB5-Z9nwHGs" target="_blank" rel="noopener"><img src="https://img.youtube.com/vi/LB5-Z9nwHGs/mqdefault.jpg" alt="" loading="lazy" onerror="this.closest('.card-thumb').style.display='none'"></a></div>
+  <div class="card-top">
+    <span class="channel-name">Brian Stoffel</span>
+    <span class="card-badges"><span class="badge-sent bullish">▲ bullish</span></span>
+  </div>
+  <h3><a href="https://www.youtube.com/watch?v=LB5-Z9nwHGs" target="_blank" rel="noopener">I Was Wrong About My 2026 Stock Picks (Mostly)</a></h3>
+  <div class="tags"><a class="ticker" href="../ticker/MSFT.html">MSFT</a><a class="ticker" href="../ticker/ADBE.html">ADBE</a><a class="ticker" href="../ticker/SNOW.html">SNOW</a><a class="ticker" href="../ticker/PLTR.html">PLTR</a><a class="ticker" href="../ticker/SHOP.html">SHOP</a><span class="topic">個別銘柄分析</span><span class="topic">投資戦略</span><span class="topic">マクロ経済</span></div>
+  <p class="summary">Brian Stoffelは2026年に選んだ上位5銘柄を再評価し、AIの加速とSaaS企業の耐久性を基準に再分類した。<b>MSFT</b>と<b>ADBE</b>はAIシフトでの成長が確実とし、<b>SNOW</b>と<b>PLTR</b>は市場が過小評価していると指摘し買い場と評価した。一方<b>SHOP</b>は競争激化でリスクが高く、ポジション削減を推奨した。</p>
+  <details class="points-details"><summary>key points <span class="points-count">5</span></summary><ul class="points"><li>AI技術の普及に伴い、<b>MSFT</b>と<b>ADBE</b>は売上と利益の拡大が期待できる。</li><li><b>SNOW</b>はデータウェアハウス市場でシェア拡大が続き、バリュエーションが割安と判断された。</li><li><b>PLTR</b>は政府・民間のAIプロジェクト受注が増加し、成長余地が大きい。</li><li><b>SHOP</b>は競合増加とマージン圧迫が顕在化し、ポジションの見直しが必要。</li><li>SaaS企業は「脆弱バケット」「ワイルドカードバケット」「ロバスト・アンチフラジル」へ分類し、投資リスクを評価した。</li></ul></details>
+  <div class="card-footer">
+    <time>2026-12-16 05:48 JST</time>
+    <a class="watch-btn" href="https://www.youtube.com/watch?v=LB5-Z9nwHGs" target="_blank" rel="noopener">watch ↗</a>
+  </div>
+</article>
+<article class="card sent-bullish" data-sentiment="bullish" data-tickers="NBIS">
+  <div class="card-thumb"><a href="https://www.youtube.com/watch?v=jk3nKHkd0Dc" target="_blank" rel="noopener"><img src="https://img.youtube.com/vi/jk3nKHkd0Dc/mqdefault.jpg" alt="" loading="lazy" onerror="this.closest('.card-thumb').style.display='none'"></a></div>
+  <div class="card-top">
+    <span class="channel-name">Rick Orford</span>
+    <span class="card-badges"><span class="badge-sent bullish">▲ bullish</span></span>
+  </div>
+  <h3><a href="https://www.youtube.com/watch?v=jk3nKHkd0Dc" target="_blank" rel="noopener">Nebius Stock: Can Prepayments Fund a $45B Build?</a></h3>
+  <div class="tags"><a class="ticker" href="../ticker/NBIS.html">NBIS</a><span class="topic">個別銘柄分析</span><span class="topic">バリュエーション</span><span class="topic">DCF分析</span></div>
+  <p class="summary"><b>NBIS</b>は顧客からの前払いがAIインフラ構築資金になるが、現金流出が続く理由は売掛金約40億ドルにある。2027年までに予定される400〜450億ドルの投資のうち、前払いと売掛金でどれだけ賄えるかを分析し、DCFとSimply Wall Stの評価から、現在の株価は割安で、最大で<b>NBIS</b>株を購入できる価格を提示している。</p>
+  <details class="points-details"><summary>key points <span class="points-count">3</span></summary><ul class="points"><li>顧客前払いはAI構築費用の一部をカバーするが、売掛金が約40億ドルあり、現金流出の要因となっている。</li><li>2027年までの400〜450億ドル規模の投資計画に対し、前払いと売掛金で賄える資金額を算出し、資金不足リスクを評価。</li><li>Simply Wall St の評価と平均アナリスト目標価格を比較し、DCF分析に基づく最大許容購入価格を提示している。</li></ul></details>
+  <div class="card-footer">
+    <time>2026-12-16 02:00 JST</time>
+    <a class="watch-btn" href="https://www.youtube.com/watch?v=jk3nKHkd0Dc" target="_blank" rel="noopener">watch ↗</a>
+  </div>
+</article>
+<article class="card sent-bullish" data-sentiment="bullish" data-tickers="ON">
+  <div class="card-thumb"><a href="https://www.youtube.com/watch?v=ayh6xz21SdQ" target="_blank" rel="noopener"><img src="https://img.youtube.com/vi/ayh6xz21SdQ/mqdefault.jpg" alt="" loading="lazy" onerror="this.closest('.card-thumb').style.display='none'"></a></div>
+  <div class="card-top">
+    <span class="channel-name">Parkev's Picks</span>
+    <span class="card-badges"><span class="badge-sent bullish">▲ bullish</span></span>
+  </div>
+  <h3><a href="https://www.youtube.com/watch?v=ayh6xz21SdQ" target="_blank" rel="noopener">I'm Upgrading This Beaten-Down and Undervalued Chip Stock to a Buy Right Now in December | AI Stocks</a></h3>
+  <div class="tags"><a class="ticker" href="../ticker/ON.html">ON</a><span class="topic">個別銘柄分析</span><span class="topic">マクロ経済</span><span class="topic">決算分析</span></div>
+  <p class="summary"><b>ON</b> は業績が回復基調にあり、評価が過小評価されていると判断したため、現在の株価は買い場と考えます。AI需要の拡大と同社の製品ラインアップがマクロトレンドと合致しており、今後数四半期で売上と利益が顕著に伸びる見込みです。目標価格は現在の株価の約30%上昇を想定しています。</p>
+  <details class="points-details"><summary>key points <span class="points-count">4</span></summary><ul class="points"><li>AI関連需要の増加が半導体メーカー全体の売上を押し上げており、<b>ON</b> はその恩恵を受けやすいポジションにある。</li><li>同社の最新製品群は高効率パワー半導体で、主要顧客からの受注が増加傾向にある。</li><li>財務指標を見ると、PERが業界平均を大きく下回っており、割安感が強い。</li><li>テクニカル的には株価が重要なサポートラインを割り込んだ後、反発の兆しが見られ、エントリーポイントとして適切。</li></ul></details>
+  <div class="card-footer">
+    <time>2026-12-16 01:45 JST</time>
+    <a class="watch-btn" href="https://www.youtube.com/watch?v=ayh6xz21SdQ" target="_blank" rel="noopener">watch ↗</a>
+  </div>
+</article>
+<article class="card sent-bullish" data-sentiment="bullish" data-tickers="NOW">
+  <div class="card-thumb"><a href="https://www.youtube.com/watch?v=Xqx0cewxjiE" target="_blank" rel="noopener"><img src="https://img.youtube.com/vi/Xqx0cewxjiE/mqdefault.jpg" alt="" loading="lazy" onerror="this.closest('.card-thumb').style.display='none'"></a></div>
+  <div class="card-top">
+    <span class="channel-name">Parkev's Picks</span>
+    <span class="card-badges"><span class="badge-sent bullish">▲ bullish</span></span>
+  </div>
+  <h3><a href="https://www.youtube.com/watch?v=Xqx0cewxjiE" target="_blank" rel="noopener">Why Is ServiceNow Stock Crashing, and is it a Buying Opportunity? | NOW Stock Analysis</a></h3>
+  <div class="tags"><a class="ticker" href="../ticker/NOW.html">NOW</a><span class="topic">個別銘柄分析</span><span class="topic">決算分析</span></div>
+  <p class="summary"><b>NOW</b> の株価急落は主に最新決算での売上成長鈍化とガイダンスの引き下げが原因とされるが、同社の長期的なサブスクリプションビジネスと高い顧客維持率は依然として堅牢であり、現在の株価は過小評価されている可能性がある。バリュエーション指標（EV/EBITDA、P/E）は業界平均を下回っており、リスクはマクロ経済の不透明感と金利上昇だが、これらは短期的な要因に過ぎない。したがって、現在の調整局面は <b>NOW</b> を買い増しする好機と捉えるべきである。</p>
+  <details class="points-details"><summary>key points <span class="points-count">4</span></summary><ul class="points"><li>最新四半期の売上成長率が予想を下回り、ガイダンスが下方修正されたことが株価下落の直接要因。</li><li>サブスクリプションベースの収益構造と高い顧客維持率は長期的な収益安定性を支える。</li><li>EV/EBITDA と P/E が同業平均より低く、割安感がある。</li><li>金利上昇と景気減速リスクはあるが、短期的な市場過敏反応と見做せる。</li></ul></details>
+  <div class="card-footer">
+    <time>2026-12-16 00:45 JST</time>
+    <a class="watch-btn" href="https://www.youtube.com/watch?v=Xqx0cewxjiE" target="_blank" rel="noopener">watch ↗</a>
+  </div>
+</article>
+<article class="card sent-bullish" data-sentiment="bullish" data-tickers="ZETA">
+  <div class="card-thumb"><a href="https://www.youtube.com/watch?v=nDgRgk3H1DQ" target="_blank" rel="noopener"><img src="https://img.youtube.com/vi/nDgRgk3H1DQ/mqdefault.jpg" alt="" loading="lazy" onerror="this.closest('.card-thumb').style.display='none'"></a></div>
+  <div class="card-top">
+    <span class="channel-name">Parkev's Picks</span>
+    <span class="card-badges"><span class="badge-sent bullish">▲ bullish</span></span>
+  </div>
+  <h3><a href="https://www.youtube.com/watch?v=nDgRgk3H1DQ" target="_blank" rel="noopener">Should You Buy Zeta Global Stock Before 2027?</a></h3>
+  <div class="tags"><a class="ticker" href="../ticker/ZETA.html">ZETA</a><span class="topic">個別銘柄分析</span><span class="topic">決算分析</span><span class="topic">市場見通し</span></div>
+  <p class="summary"><b>Zeta Global</b>は2027年までに売上と利益が大幅に伸びる見込みで、現在は割安評価と成長余地が大きいと判断し、買いを推奨する。</p>
+  <details class="points-details"><summary>key points <span class="points-count">4</span></summary><ul class="points"><li>2024年度の売上は前年同期比30%増で、AI駆動のデータマーケティング事業が牽引している。</li><li>同社のPERは業界平均の15倍に対し12倍で、割安感がある。</li><li>2025年から2027年にかけて、広告支出の回復と新規顧客獲得でEBITDAマージンが20%超えると予測される。</li><li>主要顧客の長期契約更新率が90%を超えており、収益の安定性が高い。</li></ul></details>
+  <div class="card-footer">
+    <time>2026-12-16 00:45 JST</time>
+    <a class="watch-btn" href="https://www.youtube.com/watch?v=nDgRgk3H1DQ" target="_blank" rel="noopener">watch ↗</a>
+  </div>
+</article>
+<article class="card sent-bullish" data-sentiment="bullish" data-tickers="AMD PLTR SPOT HIMS DUOL">
+  <div class="card-thumb"><a href="https://www.youtube.com/watch?v=lnhw0p1KDdM" target="_blank" rel="noopener"><img src="https://img.youtube.com/vi/lnhw0p1KDdM/mqdefault.jpg" alt="" loading="lazy" onerror="this.closest('.card-thumb').style.display='none'"></a></div>
+  <div class="card-top">
+    <span class="channel-name">Antonio Linares</span>
+    <span class="card-badges"><span class="badge-sent bullish">▲ bullish</span></span>
+  </div>
+  <h3><a href="https://www.youtube.com/watch?v=lnhw0p1KDdM" target="_blank" rel="noopener">early AMD investor: how to get rich from the AI selloff (watch before the rebound)</a></h3>
+  <div class="tags"><a class="ticker" href="../ticker/AMD.html">AMD</a><a class="ticker" href="../ticker/PLTR.html">PLTR</a><a class="ticker" href="../ticker/SPOT.html">SPOT</a><a class="ticker" href="../ticker/HIMS.html">HIMS</a><a class="ticker" href="../ticker/DUOL.html">DUOL</a><span class="topic">個別銘柄分析</span><span class="topic">投資戦略</span></div>
+  <p class="summary">投資家は <b>AMD</b> のようにフリーキャッシュフロー・パー・シェアが改善すれば株価が上昇すると主張し、<b>AMD</b> は過去に -$0.25 から $4 へと転換したと指摘する。<b>Palantir</b>, <b>Spotify</b>, <b>Hims</b>, <b>Duolingo</b> も「Costcoアルゴリズム」や「Ontology Velocity」の概念で、規模拡大に伴うコスト低減と顧客還元が続くと評価し、現在の大幅なドローダウンは買い機会とみなす。</p>
+  <details class="points-details"><summary>key points <span class="points-count">4</span></summary><ul class="points"><li>フリーキャッシュフロー・パー・シェアの改善が株価上昇の主要指標である。</li><li>Costcoアルゴリズム：規模拡大でコストが低減し、顧客に還元されるビジネスモデルが長期的に価値を創出する。</li><li>Ontology Velocity：ネットワーク効果とAIが相乗し、データとモデルが循環的に向上し続ける。</li><li>大幅なドローダウンは企業の根本的なファンダメンタルが変わっていなければ買い機会である。</li></ul></details>
+  <div class="card-footer">
+    <time>2026-12-16 00:32 JST</time>
+    <a class="watch-btn" href="https://www.youtube.com/watch?v=lnhw0p1KDdM" target="_blank" rel="noopener">watch ↗</a>
+  </div>
+</article>
+<article class="card sent-bearish" data-sentiment="bearish" data-tickers="IONQ NVDA">
+  <div class="card-thumb"><a href="https://www.youtube.com/watch?v=jvz5ggfWkeo" target="_blank" rel="noopener"><img src="https://img.youtube.com/vi/jvz5ggfWkeo/mqdefault.jpg" alt="" loading="lazy" onerror="this.closest('.card-thumb').style.display='none'"></a></div>
+  <div class="card-top">
+    <span class="channel-name">Rick Orford</span>
+    <span class="card-badges"><span class="badge-sent bearish">▼ bearish</span></span>
+  </div>
+  <h3><a href="https://www.youtube.com/watch?v=jvz5ggfWkeo" target="_blank" rel="noopener">IonQ Sold Out for 2027? Why the Stock Is Still Down 37%</a></h3>
+  <div class="tags"><a class="ticker" href="../ticker/IONQ.html">IONQ</a><a class="ticker" href="../ticker/NVDA.html">NVDA</a><span class="topic">個別銘柄分析</span><span class="topic">バリュエーション</span><span class="topic">決算分析</span></div>
+  <p class="summary"><b>IONQ</b>は2027年分のSuperion 256容量をすべて販売したと主張しているが、株価は過去1年で約37%下落している。売り切れが示すのは将来の受注残高であり、現在の売上や非現金利益の影響を考慮すると実質的な収益は限定的である。DCF分析とフリーキャッシュフローから導出された最大株価は市場価格を大きく下回り、現在の株価は過大評価と判断できる。</p>
+  <details class="points-details"><summary>key points <span class="points-count">4</span></summary><ul class="points"><li>2027年分の受注が売り切れでも、実際の売上は残存パフォーマンス義務と非現金利益に依存する。</li><li>取得したFoundry事業による売上が336%成長を牽引しているが、キャッシュフローは依然として弱い。</li><li>フリーキャッシュフローから算出した株価価値は約4.90ドルで、アナリスト目標価格54.28ドルと大きく乖離している。</li><li>DCFによる最大株価算出は現在の市場価格を下回り、過大評価のリスクが高いと結論付けている。</li></ul></details>
+  <div class="card-footer">
+    <time>2026-12-16 00:00 JST</time>
+    <a class="watch-btn" href="https://www.youtube.com/watch?v=jvz5ggfWkeo" target="_blank" rel="noopener">watch ↗</a>
+  </div>
+</article>
+<article class="card sent-bearish" data-sentiment="bearish" data-tickers="TSLA NVDA META AMZN JPM">
+  <div class="card-thumb"><a href="https://www.youtube.com/watch?v=WSxjopnOO68" target="_blank" rel="noopener"><img src="https://img.youtube.com/vi/WSxjopnOO68/mqdefault.jpg" alt="" loading="lazy" onerror="this.closest('.card-thumb').style.display='none'"></a></div>
+  <div class="card-top">
+    <span class="channel-name">WallStreetZen</span>
+    <span class="card-badges"><span class="badge-sent bearish">▼ bearish</span></span>
+  </div>
+  <h3><a href="https://www.youtube.com/watch?v=WSxjopnOO68" target="_blank" rel="noopener">Every Stock Michael Burry Is Betting Against Right Now (5 Big Shorts)</a></h3>
+  <div class="tags"><a class="ticker" href="../ticker/TSLA.html">TSLA</a><a class="ticker" href="../ticker/NVDA.html">NVDA</a><a class="ticker" href="../ticker/META.html">META</a><a class="ticker" href="../ticker/AMZN.html">AMZN</a><a class="ticker" href="../ticker/JPM.html">JPM</a><span class="topic">個別銘柄分析</span><span class="topic">市場見通し</span><span class="topic">投資戦略</span></div>
+  <p class="summary">Michael Burryは現在、<b>TSLA</b>、<b>NVDA</b>、<b>META</b>、<b>AMZN</b>、<b>JPM</b>の5銘柄に対して弱気のポジションを取っていると指摘している。評価が過度に拡大し、利益成長が鈍化している点や、金融セクターの潜在的リスクが強調されている。唯一の例外として、<b>JPM</b>は過小評価されている可能性があり、買い機会と見なされている。</p>
+  <details class="points-details"><summary>key points <span class="points-count">5</span></summary><ul class="points"><li>Burryは<b>TSLA</b>の高評価と需要減少を根拠にショートしている。</li><li><b>NVDA</b>はAIブームによる過熱感と利益率低下がリスクとされている。</li><li><b>META</b>はユーザー成長の停滞と広告収入の減少が懸念材料。</li><li><b>AMZN</b>は物流コスト上昇と利益率圧迫が評価低下の要因。</li><li>一方<b>JPM</b>はバランスシートの強さと金利上昇局面での利益拡大余地から割安と評価されている。</li></ul></details>
+  <div class="card-footer">
+    <time>2026-12-15 23:00 JST</time>
+    <a class="watch-btn" href="https://www.youtube.com/watch?v=WSxjopnOO68" target="_blank" rel="noopener">watch ↗</a>
+  </div>
+</article>
+<article class="card sent-bullish" data-sentiment="bullish" data-tickers="ANT">
+  <div class="card-thumb"><a href="https://www.youtube.com/watch?v=1eMdBheCARU" target="_blank" rel="noopener"><img src="https://img.youtube.com/vi/1eMdBheCARU/mqdefault.jpg" alt="" loading="lazy" onerror="this.closest('.card-thumb').style.display='none'"></a></div>
+  <div class="card-top">
+    <span class="channel-name">Sven Carlin</span>
+    <span class="card-badges"><span class="badge-sent bullish">▲ bullish</span></span>
+  </div>
+  <h3><a href="https://www.youtube.com/watch?v=1eMdBheCARU" target="_blank" rel="noopener">Anthropic ANT Stock Analysis | NEW Wall Street Price Targets + My Price Target</a></h3>
+  <div class="tags"><a class="ticker" href="../ticker/ANT.html">ANT</a><span class="topic">個別銘柄分析</span><span class="topic">AI市場</span><span class="topic">バリュエーション</span></div>
+  <p class="summary"><b>ANT</b> はAIインフラ市場で急成長する需要に乗り、収益拡大とマージン改善が期待できるため、現在の株価は割安と判断し、<b>ANT</b> の目標株価は<price>と設定した。</p>
+  <details class="points-details"><summary>key points <span class="points-count">4</span></summary><ul class="points"><li>AI生成コンテンツ需要の増加で <b>ANT</b> の主要顧客基盤が拡大している。</li><li>同社は大手クラウドプロバイダーとの提携を進め、収益の安定化とスケールメリットを獲得。</li><li>現在の株価は同業他社と比較してPERが低く、割安感がある。</li><li>マクロ的にAI投資が加速する中、 <b>ANT</b> は市場シェア拡大の余地が大きい。</li></ul></details>
+  <div class="card-footer">
+    <time>2026-12-15 22:00 JST</time>
+    <a class="watch-btn" href="https://www.youtube.com/watch?v=1eMdBheCARU" target="_blank" rel="noopener">watch ↗</a>
+  </div>
+</article>
+<article class="card sent-bearish" data-sentiment="bearish" data-tickers="NVDA">
+  <div class="card-thumb"><a href="https://www.youtube.com/watch?v=42IuqQ1uMio" target="_blank" rel="noopener"><img src="https://img.youtube.com/vi/42IuqQ1uMio/mqdefault.jpg" alt="" loading="lazy" onerror="this.closest('.card-thumb').style.display='none'"></a></div>
+  <div class="card-top">
+    <span class="channel-name">Parkev's Picks</span>
+    <span class="card-badges"><span class="badge-sent bearish">▼ bearish</span></span>
+  </div>
+  <h3><a href="https://www.youtube.com/watch?v=42IuqQ1uMio" target="_blank" rel="noopener">Is Nvidia Stock Worth The Risk After I Read Every Page of the 10Q? | NVDA Stock Analysis</a></h3>
+  <div class="tags"><a class="ticker" href="../ticker/NVDA.html">NVDA</a><span class="topic">個別銘柄分析</span><span class="topic">決算分析</span><span class="topic">マクロ経済</span></div>
+  <p class="summary"><b>NVDA</b>の最新10Qを詳細に検証した結果、売上成長は依然として堅調だが、AI需要の過熱感と高評価がリスクとなり、現在の株価は過大評価されている可能性が高い。利益率の低下と在庫増加が懸念材料であり、短期的には調整局面が予想される。長期的な成長余地はあるものの、現時点でのエントリーは慎重にすべきと結論付けている。</p>
+  <details class="points-details"><summary>key points <span class="points-count">4</span></summary><ul class="points"><li>10Qから見える売上は前年同期比で増加しているが、AI関連の受注は一部前倒しであり持続性に不透明感がある。</li><li>営業利益率が前年同期比で低下し、在庫水準が上昇していることから、需要過熱リスクが顕在化している。</li><li>株価は過去12か月で200%以上上昇しており、PERが業界平均を大きく上回っているため割高感が強い。</li><li>マクロ的に金利上昇局面が続くと、ハイテク株への資金流入が減少し、NVDAは下落圧力を受けやすい。</li></ul></details>
+  <div class="card-footer">
+    <time>2026-12-15 20:45 JST</time>
+    <a class="watch-btn" href="https://www.youtube.com/watch?v=42IuqQ1uMio" target="_blank" rel="noopener">watch ↗</a>
+  </div>
+</article>
+<article class="card sent-neutral" data-sentiment="neutral" data-tickers="">
+  <div class="card-thumb"><a href="https://www.youtube.com/watch?v=fTyqmiKA0WY" target="_blank" rel="noopener"><img src="https://img.youtube.com/vi/fTyqmiKA0WY/mqdefault.jpg" alt="" loading="lazy" onerror="this.closest('.card-thumb').style.display='none'"></a></div>
+  <div class="card-top">
+    <span class="channel-name">Sven Carlin</span>
+    <span class="card-badges"><span class="badge-promo">&#9888; promo-heavy</span><span class="badge-sent neutral">● neutral</span></span>
+  </div>
+  <h3><a href="https://www.youtube.com/watch?v=fTyqmiKA0WY" target="_blank" rel="noopener">Wall Street Doesn't Care About You - Here is Your Advantage</a></h3>
+  <div class="tags"><span class="topic">投資戦略</span><span class="topic">市場見通し</span></div>
+  <p class="summary">実質的な投資テーゼは提示されておらず、Wall Street が個人投資家を軽視しているという主張と、価値投資の重要性を説く内容です。</p>
+  <details class="points-details"><summary>key points <span class="points-count">2</span></summary><ul class="points"><li>Wall Street は個人投資家の利益を優先しないという認識が重要。</li><li>価値投資のアプローチが個人投資家にとっての優位性になる。</li></ul></details>
+  <div class="card-footer">
+    <time>2026-12-16 04:00 JST</time>
+    <a class="watch-btn" href="https://www.youtube.com/watch?v=fTyqmiKA0WY" target="_blank" rel="noopener">watch ↗</a>
+  </div>
+</article>
+<article class="card sent-neutral" data-sentiment="neutral" data-tickers="">
+  <div class="card-thumb"><a href="https://www.youtube.com/watch?v=HGy-SREMXnE" target="_blank" rel="noopener"><img src="https://img.youtube.com/vi/HGy-SREMXnE/mqdefault.jpg" alt="" loading="lazy" onerror="this.closest('.card-thumb').style.display='none'"></a></div>
+  <div class="card-top">
+    <span class="channel-name">Wolf of Dubai</span>
+    <span class="card-badges"><span class="badge-sent neutral">● neutral</span></span>
+  </div>
+  <h3><a href="https://www.youtube.com/watch?v=HGy-SREMXnE" target="_blank" rel="noopener">Musk predicts ‘universal epic income’ in five to ten years</a></h3>
+  <div class="tags"><span class="topic">マクロ経済</span></div>
+  <p class="summary">実質的な投資情報なし</p>
+  
+  <div class="card-footer">
+    <time>2026-12-17 08:06 JST</time>
+    <a class="watch-btn" href="https://www.youtube.com/watch?v=HGy-SREMXnE" target="_blank" rel="noopener">watch ↗</a>
+  </div>
+</article>
+<article class="card sent-neutral" data-sentiment="neutral" data-tickers="">
+  <div class="card-thumb"><a href="https://www.youtube.com/watch?v=07GuoU58TYE" target="_blank" rel="noopener"><img src="https://img.youtube.com/vi/07GuoU58TYE/mqdefault.jpg" alt="" loading="lazy" onerror="this.closest('.card-thumb').style.display='none'"></a></div>
+  <div class="card-top">
+    <span class="channel-name">Wolf of Dubai</span>
+    <span class="card-badges"><span class="badge-sent neutral">● neutral</span></span>
+  </div>
+  <h3><a href="https://www.youtube.com/watch?v=07GuoU58TYE" target="_blank" rel="noopener">Tom Lee on investing when the risks sound like science fiction</a></h3>
+  <div class="tags"><span class="topic">市場見通し</span><span class="topic">マクロ経済</span><span class="topic">投資戦略</span></div>
+  <p class="summary">実質的な投資情報なし</p>
+  
+  <div class="card-footer">
+    <time>2026-12-17 01:13 JST</time>
+    <a class="watch-btn" href="https://www.youtube.com/watch?v=07GuoU58TYE" target="_blank" rel="noopener">watch ↗</a>
+  </div>
+</article>
+      <div id="no-results">// no results matching filters</div>
+    </div>
+  </div>
+
+  <footer>// top investment voices, distilled &nbsp;·&nbsp; 2026-12-17 11:19 JST &nbsp;·&nbsp; powered by <a href="https://suno.com/@crazyzenmonk" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;border-bottom:1px solid rgba(255,255,255,0.2);">CZM PROJECT</a></footer>
+
+  <script>
+    // IntersectionObserver card fade-in
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.06 });
+    document.querySelectorAll('.card').forEach((c, i) => {
+      c.style.transitionDelay = Math.min(i * 35, 280) + 'ms';
+      observer.observe(c);
+    });
+
+    // Filters
+    let activeSentiment = 'all';
+    let activeTicker = null;
+    const allCards = document.querySelectorAll('.card');
+
+    function applyFilters() {
+      let visible = 0;
+      allCards.forEach(c => {
+        const matchS = activeSentiment === 'all' || c.dataset.sentiment === activeSentiment;
+        const matchT = !activeTicker || (c.dataset.tickers || '').split(' ').includes(activeTicker);
+        if (matchS && matchT) { c.classList.remove('hidden'); visible++; }
+        else { c.classList.add('hidden'); }
+      });
+      document.getElementById('no-results').style.display = visible === 0 ? 'block' : 'none';
+    }
+
+    document.querySelectorAll('[data-filter]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        btn.closest('.filter-segment').querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        activeSentiment = btn.dataset.filter;
+        applyFilters();
+      });
+    });
+
+    // Trending Tickers → 銘柄フィルタ（再クリックで解除）
+    document.querySelectorAll('.trend-chip').forEach(chip => {
+      chip.addEventListener('click', () => {
+        const t = chip.dataset.ticker;
+        activeTicker = (activeTicker === t) ? null : t;
+        document.querySelectorAll('.trend-chip').forEach(c2 =>
+          c2.classList.toggle('active', c2.dataset.ticker === activeTicker));
+        if (activeTicker) {
+          document.getElementById('grid').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+        applyFilters();
+      });
+    });
+
+    // bg canvas
+    (function () {
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const canvas = document.getElementById('bgCanvas');
+  if (!canvas) return;
+  const ctx = canvas.getContext('2d');
+  if (!ctx) return;
+
+  const TICKERS = ["MU", "NVDA", "AMD", "ORCL", "AMZN", "TSLA", "APP", "USO", "GME", "PANW", "GOOG", "SKHY", "AAPL", "BMNR", "UBER", "MSFT", "ADBE", "SNOW", "PLTR", "SHOP", "NBIS", "ON", "NOW", "ZETA", "SPOT", "HIMS", "DUOL", "IONQ", "META", "JPM", "ANT"];
+  const chars = (TICKERS.length ? TICKERS.join(' ') : 'ALPHADIGEST').split('');
+
+  // 4x4 Bayer ordered dither
+  const BAYER = [[0,8,2,10],[12,4,14,6],[3,11,1,9],[15,7,13,5]];
+  function dither(x, y) { return (BAYER[y & 3][x & 3] / 16) - 0.5; }
+
+  // 1/f pink noise
+  function pinkNoise() {
+    const b = [0,0,0,0,0,0,0];
+    return { next() {
+      const w = (Math.random() - 0.5) * 2;
+      b[0]=0.99886*b[0]+w*0.0555; b[1]=0.99332*b[1]+w*0.0751;
+      b[2]=0.96900*b[2]+w*0.1539; b[3]=0.86650*b[3]+w*0.3105;
+      b[4]=0.55000*b[4]+w*0.5330; b[5]=-0.7616*b[5]-w*0.0169;
+      const v = b[0]+b[1]+b[2]+b[3]+b[4]+b[5]+b[6]+w*0.5362;
+      b[6] = w * 0.1159;
+      return v * 0.11;
+    }};
+  }
+
+  const G = 13;
+  const noise = pinkNoise();
+  let W = 0, H = 0, phase = 0, last = performance.now();
+
+  function resize() {
+    W = window.innerWidth; H = window.innerHeight;
+    canvas.width = W; canvas.height = H;
+  }
+  window.addEventListener('resize', resize, { passive: true });
+  resize();
+
+  function frame(ts) {
+    const dt = Math.min(0.05, (ts - last) / 1000);
+    last = ts;
+    phase += (Math.PI * 2 / 10) * dt;
+
+    const fv = noise.next();
+    const ampScale = 1 + fv * 0.18;
+    const intOff   = fv * 0.045;
+
+    ctx.clearRect(0, 0, W, H);
+    ctx.font = "bold 9px 'JetBrains Mono',monospace";
+    ctx.textBaseline = 'top';
+
+    const cols = Math.ceil(W / G);
+    const rows = Math.ceil(H / G);
+    const cy   = rows * 0.58;
+    const base = rows / 4;
+    const amp  = base * ampScale;
+    const freq = 0.036;
+    const sp2  = phase * 0.86;
+
+    for (let y = 0; y < rows; y++) {
+      for (let x = 0; x < cols; x++) {
+        const w1   = Math.sin(x * freq + phase) * amp;
+        const w2   = Math.cos(x * freq * 0.5 - sp2) * (base * 0.42 * ampScale);
+        const dist = Math.abs(y - (cy + w1 + w2));
+        let   int  = Math.max(0, 1 - dist / 12);
+        int += Math.sin((x * 0.31 + y * 0.17) + phase * 0.35) * 0.035 + intOff;
+
+        if (int + dither(x, y) > 0.5) {
+          ctx.fillStyle = 'rgba(0,255,136,0.22)';
+          ctx.fillText(chars[x % chars.length], x * G, y * G);
+        }
+      }
+    }
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+})();
+  </script>
+
+</body>
+</html>
