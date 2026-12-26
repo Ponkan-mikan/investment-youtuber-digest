@@ -1,6 +1,177 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "results": [
+    {
+      "channel_name": "Wolf of Dubai",
+      "video_id": "dCgzH536_SU",
+      "title": "Musk explains what his net worth actually consists of",
+      "url": "https://www.youtube.com/watch?v=dCgzH536_SU",
+      "published": "2026-12-26T01:09:44+00:00",
+      "analysis": {
+        "summary_ja": "実質的な投資テーゼはなく、Elon Musk の資産が <b>TSLA</b> など創業企業の株式保有に依存していることを説明しているだけです。",
+        "tickers": [
+          "TSLA"
+        ],
+        "undervalued_picks": [],
+        "key_points": [],
+        "sentiment": "neutral",
+        "topics": [
+          "個別銘柄分析"
+        ],
+        "importance": 1,
+        "has_thesis": false,
+        "promoLevel": "low"
+      },
+      "price_snapshot": {
+        "AAPL": 345.67,
+        "ALAB": 207.05,
+        "AMZN": 274.21,
+        "AXON": 440.53,
+        "GOOGL": 292.91,
+        "META": 736.89,
+        "MRVL": 160.61,
+        "MSFT": 466.63,
+        "MU": 760.19,
+        "NVDA": 141.83,
+        "PLTR": 208.16,
+        "SHOP": 179.99,
+        "SNDK": 87.46,
+        "SOFI": 13.36,
+        "TSLA": 393.52
+      }
+    },
+    {
+      "channel_name": "Rick Orford",
+      "video_id": "lSGIksxrlNY",
+      "title": "Astera Labs Stock Down 60%: Is Marvell's Warning Real?",
+      "url": "https://www.youtube.com/watch?v=lSGIksxrlNY",
+      "published": "2026-12-25T15:00:25+00:00",
+      "analysis": {
+        "summary_ja": "<b>Astera Labs</b>（<b>ALAB</b>）の株価はMarvell（<b>MRVL</b>）のUALinkに関するコメントで大きく下落したが、同社の売上は154%成長しており、UALinkスイッチへの依存度は低い。最大の顧客が売上の53%を占める点がリスク要因となり、DCFや複数のバリュエーション手法から導かれる上限価格は現在の株価を上回っていないため、過大評価の可能性が高い。",
+        "tickers": [
+          "ALAB",
+          "MRVL"
+        ],
+        "undervalued_picks": [],
+        "key_points": [
+          "MarvellのコメントはUALinkスイッチ市場の縮小を示唆するが、<b>Astera Labs</b>の現在の売上はUALinkに依存していない。",
+          "売上の53%を占める単一顧客の存在が事業リスクを増大させ、設計変更が株価に大きく影響する可能性がある。",
+          "DCFやSimply Wall Street、Wall Streetの目標株価を比較した結果、算出された上限価格は現行株価を下回っており、過大評価と判断できる。",
+          "今後注視すべきシグナルは顧客構成の変化、スイッチ製品の市場動向、そして四半期ガイダンスの達成度である。"
+        ],
+        "sentiment": "bearish",
+        "topics": [
+          "個別銘柄分析",
+          "バリュエーション分析",
+          "リスク評価"
+        ],
+        "importance": 4,
+        "has_thesis": true,
+        "promoLevel": "medium"
+      },
+      "price_snapshot": {
+        "AAPL": 345.67,
+        "ALAB": 207.05,
+        "AMZN": 274.21,
+        "AXON": 440.53,
+        "GOOGL": 292.91,
+        "META": 736.89,
+        "MRVL": 160.61,
+        "MSFT": 466.63,
+        "MU": 760.19,
+        "NVDA": 141.83,
+        "PLTR": 208.16,
+        "SHOP": 179.99,
+        "SNDK": 87.46,
+        "SOFI": 13.36,
+        "TSLA": 393.52
+      }
+    },
+    {
+      "channel_name": "Parkev's Picks",
+      "video_id": "4SrKw8CJ1fE",
+      "title": "You Won't Believe What Jensen Huang Just Said! | NVDA Stock Analysis",
+      "url": "https://www.youtube.com/watch?v=4SrKw8CJ1fE",
+      "published": "2026-12-25T14:45:00+00:00",
+      "analysis": {
+        "summary_ja": "<b>NVDA</b> がAIブームの中心で成長を加速させると予測し、同社のデータセンター需要と新世代GPUの技術リーダーシップが株価上昇の主要ドライバーになると結論付けている。現在の株価は過小評価されており、2025年までに <b>NVDA</b> の目標価格は800ドルになると提示している。",
+        "tickers": [
+          "NVDA"
+        ],
+        "undervalued_picks": [
+          "NVDA"
+        ],
+        "key_points": [
+          "Jensen Huang の最新発言は、AIインフラ需要が今後数年で倍増すると示唆しており、<b>NVDA</b> のデータセンター売上が大幅に伸びる根拠になる。",
+          "新世代GPU（H100以降）の性能向上とエネルギー効率が、競合他社に対する技術的優位性を確保し、価格プレミアムを維持できる。",
+          "現在の株価は過去12か月の平均PERと比較して割安であり、目標価格800ドルは約30%の上昇余地を示す。",
+          "マクロ的に見ても、米国政府のAI投資促進策とクラウドプロバイダーの拡大が <b>NVDA</b> の売上基盤を支える。"
+        ],
+        "sentiment": "bullish",
+        "topics": [
+          "個別銘柄分析",
+          "マクロ経済",
+          "決算分析"
+        ],
+        "importance": 5,
+        "has_thesis": true,
+        "promoLevel": "low"
+      },
+      "price_snapshot": {
+        "AAPL": 345.67,
+        "ALAB": 207.05,
+        "AMZN": 274.21,
+        "AXON": 440.53,
+        "GOOGL": 292.91,
+        "META": 736.89,
+        "MRVL": 160.61,
+        "MSFT": 466.63,
+        "MU": 760.19,
+        "NVDA": 141.83,
+        "PLTR": 208.16,
+        "SHOP": 179.99,
+        "SNDK": 87.46,
+        "SOFI": 13.36,
+        "TSLA": 393.52
+      }
+    },
+    {
+      "channel_name": "Sven Carlin",
+      "video_id": "07cw-kGUmb0",
+      "title": "Merry Christmas / Big Thanks TO YOU (charity)! / Christmas Investing Talk...",
+      "url": "https://www.youtube.com/watch?v=07cw-kGUmb0",
+      "published": "2026-12-25T13:00:11+00:00",
+      "analysis": {
+        "summary_ja": "実質的な投資情報なし。動画はクリスマスの挨拶と感謝のメッセージが中心で、投資テーゼは提示されていません。",
+        "tickers": [],
+        "undervalued_picks": [],
+        "key_points": [],
+        "sentiment": "neutral",
+        "topics": [
+          "投資戦略"
+        ],
+        "importance": 1,
+        "has_thesis": false,
+        "promoLevel": "high"
+      },
+      "price_snapshot": {
+        "AAPL": 345.67,
+        "ALAB": 207.05,
+        "AMZN": 274.21,
+        "AXON": 440.53,
+        "GOOGL": 292.91,
+        "META": 736.89,
+        "MRVL": 160.61,
+        "MSFT": 466.63,
+        "MU": 760.19,
+        "NVDA": 141.83,
+        "PLTR": 208.16,
+        "SHOP": 179.99,
+        "SNDK": 87.46,
+        "SOFI": 13.36,
+        "TSLA": 393.52
+      }
+    },
     {
       "channel_name": "Wolf of Dubai",
       "video_id": "bgoOh3I-ga4",
@@ -8,19 +179,19 @@
       "url": "https://www.youtube.com/watch?v=bgoOh3I-ga4",
       "published": "2026-12-25T01:33:03+00:00",
       "analysis": {
-        "summary_ja": "Masayoshi Sonは現在のAIブームを2000年のドットコムバブルと比較し、短期的な過熱感はあるものの、長期的には超知能への指数的成長が続くと予測している。特に<b>NVDA</b>や<b>TSLA</b>などAI関連銘柄は市場が過小評価していると考え、買い場と見ている。",
+        "summary_ja": "Masayoshi Sonは現在のAIブームをドットコムバブルと比較し、長期的な指数成長を予測している。彼はAI関連銘柄、特に<b>NVDA</b>や<b>GOOGL</b>が過小評価されており、今が買い時だと主張している。市場は一時的な調整に入る可能性があるが、最終的には超知能への投資が大きなリターンを生むと見ている。",
         "tickers": [
           "NVDA",
-          "TSLA"
+          "GOOGL"
         ],
         "undervalued_picks": [
           "NVDA",
-          "TSLA"
+          "GOOGL"
         ],
         "key_points": [
-          "AIブームはドットコムバブルと類似しているが、根本的な技術革新が異なるため長期的に成長が続く。",
-          "AIインフラを支える半導体企業<b>NVDA</b>は過小評価されており、株価上昇余地が大きい。",
-          "自動運転やロボティクスでAI活用が進む<b>TSLA</b>は、AI関連収益の拡大が期待できる。"
+          "AIブームはドットコムバブルと類似しており、短期的な過熱感はあるが長期的には指数関数的成長が期待できる。",
+          "現在のAI関連株は市場で過小評価されており、特に<b>NVDA</b>と<b>GOOGL</b>は買い場と判断できる。",
+          "超知能（superintelligence）の実現が進むにつれ、関連企業の収益基盤が大幅に拡大する見込み。"
         ],
         "sentiment": "bullish",
         "topics": [
@@ -33,30 +204,21 @@
         "promoLevel": "low"
       },
       "price_snapshot": {
-        "AAPL": NaN,
-        "AMD": NaN,
-        "AMZN": NaN,
-        "ASML": NaN,
-        "ASTS": NaN,
-        "AXON": NaN,
-        "BAC": NaN,
-        "BMNR": NaN,
-        "CRM": NaN,
-        "GOOGL": NaN,
-        "META": NaN,
-        "MRVL": NaN,
-        "MSFT": NaN,
-        "MU": NaN,
-        "NOW": NaN,
-        "NVDA": NaN,
-        "ORCL": NaN,
-        "PLTR": NaN,
-        "SHOP": NaN,
-        "SMCI": NaN,
-        "SNDK": NaN,
-        "SOFI": NaN,
-        "TSLA": NaN,
-        "TSM": NaN
+        "AAPL": 345.67,
+        "ALAB": 207.05,
+        "AMZN": 274.21,
+        "AXON": 440.53,
+        "GOOGL": 292.91,
+        "META": 736.89,
+        "MRVL": 160.61,
+        "MSFT": 466.63,
+        "MU": 760.19,
+        "NVDA": 141.83,
+        "PLTR": 208.16,
+        "SHOP": 179.99,
+        "SNDK": 87.46,
+        "SOFI": 13.36,
+        "TSLA": 393.52
       }
     },
     {
@@ -80,30 +242,21 @@
         "promoLevel": "low"
       },
       "price_snapshot": {
-        "AAPL": NaN,
-        "AMD": NaN,
-        "AMZN": NaN,
-        "ASML": NaN,
-        "ASTS": NaN,
-        "AXON": NaN,
-        "BAC": NaN,
-        "BMNR": NaN,
-        "CRM": NaN,
-        "GOOGL": NaN,
-        "META": NaN,
-        "MRVL": NaN,
-        "MSFT": NaN,
-        "MU": NaN,
-        "NOW": NaN,
-        "NVDA": NaN,
-        "ORCL": NaN,
-        "PLTR": NaN,
-        "SHOP": NaN,
-        "SMCI": NaN,
-        "SNDK": NaN,
-        "SOFI": NaN,
-        "TSLA": NaN,
-        "TSM": NaN
+        "AAPL": 345.67,
+        "ALAB": 207.05,
+        "AMZN": 274.21,
+        "AXON": 440.53,
+        "GOOGL": 292.91,
+        "META": 736.89,
+        "MRVL": 160.61,
+        "MSFT": 466.63,
+        "MU": 760.19,
+        "NVDA": 141.83,
+        "PLTR": 208.16,
+        "SHOP": 179.99,
+        "SNDK": 87.46,
+        "SOFI": 13.36,
+        "TSLA": 393.52
       }
     },
     {
@@ -113,52 +266,43 @@
       "url": "https://www.youtube.com/watch?v=FJc4auQFcJI",
       "published": "2026-12-24T20:30:07+00:00",
       "analysis": {
-        "summary_ja": "<b>PLTR</b> の株価は過去の急伸から調整局面に入り、利益確定売りが適切と判断される。売却タイミングは直近の抵抗帯付近で、目標価格は約12ドルと見込む。業績は依然として成長しているが、バリュエーションは過大であり、マクロリスクや競合圧力も懸念材料となる。",
+        "summary_ja": "<b>PLTR</b> の株価は過去の急伸から調整局面に入り、利益確定売りが適切と判断される。売却タイミングは現在の価格帯が過大評価されており、短期的なテクニカル指標が弱気を示すため、利益確定を推奨する。長期的な成長余地はあるものの、現時点ではリスクが高く、ポジション縮小が賢明である。",
         "tickers": [
           "PLTR"
         ],
         "undervalued_picks": [],
         "key_points": [
-          "直近のテクニカル抵抗帯（約12ドル付近）で利益確定の売りが有望。",
-          "売上は伸びているが、PERが高く割高感が強まっている。",
-          "AI関連需要は継続するが、競合増加と政府契約の不確実性がリスク。",
-          "マクロ環境の金利上昇が成長株全般に圧力をかけている。"
+          "最新の四半期決算で売上は伸びたが、利益率が低下し期待外れのガイダンスが出された。",
+          "株価は過去6か月で150%以上上昇し、相対的に高いバリュエーションとなっている。",
+          "RSI と MACD が売りシグナルを示しており、テクニカル的に下落リスクが高い。",
+          "市場全体のリスクオフ局面とAI関連株の過熱感が相まって、短期的な下落が予想される。"
         ],
         "sentiment": "bearish",
         "topics": [
           "個別銘柄分析",
-          "決算分析",
-          "テクニカル分析"
+          "テクニカル分析",
+          "決算分析"
         ],
         "importance": 4,
         "has_thesis": true,
         "promoLevel": "low"
       },
       "price_snapshot": {
-        "AAPL": NaN,
-        "AMD": NaN,
-        "AMZN": NaN,
-        "ASML": NaN,
-        "ASTS": NaN,
-        "AXON": NaN,
-        "BAC": NaN,
-        "BMNR": NaN,
-        "CRM": NaN,
-        "GOOGL": NaN,
-        "META": NaN,
-        "MRVL": NaN,
-        "MSFT": NaN,
-        "MU": NaN,
-        "NOW": NaN,
-        "NVDA": NaN,
-        "ORCL": NaN,
-        "PLTR": NaN,
-        "SHOP": NaN,
-        "SMCI": NaN,
-        "SNDK": NaN,
-        "SOFI": NaN,
-        "TSLA": NaN,
-        "TSM": NaN
+        "AAPL": 345.67,
+        "ALAB": 207.05,
+        "AMZN": 274.21,
+        "AXON": 440.53,
+        "GOOGL": 292.91,
+        "META": 736.89,
+        "MRVL": 160.61,
+        "MSFT": 466.63,
+        "MU": 760.19,
+        "NVDA": 141.83,
+        "PLTR": 208.16,
+        "SHOP": 179.99,
+        "SNDK": 87.46,
+        "SOFI": 13.36,
+        "TSLA": 393.52
       }
     },
     {
@@ -168,7 +312,7 @@
       "url": "https://www.youtube.com/watch?v=pZgviCyUKNQ",
       "published": "2026-12-24T18:13:35+00:00",
       "analysis": {
-        "summary_ja": "<b>NVDA</b>はAIブームとデータセンター需要の拡大で長期的な成長余地が大きく、現在の株価は過小評価されていると考える。業績は売上と利益が年率30%以上で伸び、マクロ的に見ても半導体供給不足が続く中でシェア拡大が期待できる。バリュエーションはPERが同業平均を下回り、割安感があるため、長期保有の買い場と判断する。",
+        "summary_ja": "<b>NVDA</b>はAIブームとデータセンター需要の拡大により長期的な成長が期待でき、現在の株価は過小評価されていると考える。マクロ的に見ても半導体供給不足が続く中で、同社の技術リーダーシップと高い利益率が優位性を支える。バリュエーションはPERが高いものの、将来キャッシュフローの割引現在価値が現在株価を上回るため、投資は「価値」よりも「ベット」的要素が強いが、長期保有でリターンが見込める。",
         "tickers": [
           "NVDA"
         ],
@@ -176,46 +320,37 @@
           "NVDA"
         ],
         "key_points": [
-          "AIとデータセンター需要の急増が <b>NVDA</b> の売上を牽引する。",
-          "同社の利益率は業界最高水準で、年率30%以上の成長が見込まれる。",
-          "現在のPERは同業平均を下回り、割安感がある。",
-          "半導体供給不足が続く中で、 <b>NVDA</b> の技術リーダーシップがシェア拡大を支える。"
+          "AIとデータセンター需要の急増が <b>NVDA</b> の売上を大幅に押し上げる。",
+          "半導体供給不足と技術リーダーシップが同社の競争優位を維持。",
+          "現在のPERは高いが、将来キャッシュフローの割引価値は株価を上回る。",
+          "投資は短期的なベット要素と長期的な価値創造の両面を持つ。"
         ],
         "sentiment": "bullish",
         "topics": [
           "個別銘柄分析",
           "マクロ経済",
-          "バリュエーション分析"
+          "バリュエーション"
         ],
-        "importance": 4,
+        "importance": 5,
         "has_thesis": true,
         "promoLevel": "medium"
       },
       "price_snapshot": {
-        "AAPL": NaN,
-        "AMD": NaN,
-        "AMZN": NaN,
-        "ASML": NaN,
-        "ASTS": NaN,
-        "AXON": NaN,
-        "BAC": NaN,
-        "BMNR": NaN,
-        "CRM": NaN,
-        "GOOGL": NaN,
-        "META": NaN,
-        "MRVL": NaN,
-        "MSFT": NaN,
-        "MU": NaN,
-        "NOW": NaN,
-        "NVDA": NaN,
-        "ORCL": NaN,
-        "PLTR": NaN,
-        "SHOP": NaN,
-        "SMCI": NaN,
-        "SNDK": NaN,
-        "SOFI": NaN,
-        "TSLA": NaN,
-        "TSM": NaN
+        "AAPL": 345.67,
+        "ALAB": 207.05,
+        "AMZN": 274.21,
+        "AXON": 440.53,
+        "GOOGL": 292.91,
+        "META": 736.89,
+        "MRVL": 160.61,
+        "MSFT": 466.63,
+        "MU": 760.19,
+        "NVDA": 141.83,
+        "PLTR": 208.16,
+        "SHOP": 179.99,
+        "SNDK": 87.46,
+        "SOFI": 13.36,
+        "TSLA": 393.52
       }
     },
     {
@@ -233,33 +368,24 @@
         "topics": [],
         "importance": 1,
         "has_thesis": false,
-        "promoLevel": "medium"
+        "promoLevel": "low"
       },
       "price_snapshot": {
-        "AAPL": NaN,
-        "AMD": NaN,
-        "AMZN": NaN,
-        "ASML": NaN,
-        "ASTS": NaN,
-        "AXON": NaN,
-        "BAC": NaN,
-        "BMNR": NaN,
-        "CRM": NaN,
-        "GOOGL": NaN,
-        "META": NaN,
-        "MRVL": NaN,
-        "MSFT": NaN,
-        "MU": NaN,
-        "NOW": NaN,
-        "NVDA": NaN,
-        "ORCL": NaN,
-        "PLTR": NaN,
-        "SHOP": NaN,
-        "SMCI": NaN,
-        "SNDK": NaN,
-        "SOFI": NaN,
-        "TSLA": NaN,
-        "TSM": NaN
+        "AAPL": 345.67,
+        "ALAB": 207.05,
+        "AMZN": 274.21,
+        "AXON": 440.53,
+        "GOOGL": 292.91,
+        "META": 736.89,
+        "MRVL": 160.61,
+        "MSFT": 466.63,
+        "MU": 760.19,
+        "NVDA": 141.83,
+        "PLTR": 208.16,
+        "SHOP": 179.99,
+        "SNDK": 87.46,
+        "SOFI": 13.36,
+        "TSLA": 393.52
       }
     },
     {
@@ -269,7 +395,7 @@
       "url": "https://www.youtube.com/watch?v=jD2SWIQtIRQ",
       "published": "2026-12-24T15:45:22+00:00",
       "analysis": {
-        "summary_ja": "<b>AXON</b>は医療・法執行向けデジタル証拠管理とボディカメラ市場で成長が期待でき、売上高の加速と利益率改善が続くと判断し、現在の株価は割安と評価する。目標価格は<b>AXON</b>株を<code>30</code>ドルとし、<b>AXON</b>株を<code>22</code>ドル付近で買い、<code>30</code>ドル付近で利確する戦略を推奨する。",
+        "summary_ja": "<b>AXON</b>は急速に拡大する公共安全テクノロジー市場でシェアを伸ばしており、売上高と利益率の改善が続いているため、現在は<b>AXON</b>を<strong>買い</strong>とするべきだと結論付けている。評価はEV/EBITDAが業界平均を下回っており、割安感があると指摘。目標株価は現在価格の約30%上昇を見込んでいる。",
         "tickers": [
           "AXON"
         ],
@@ -277,46 +403,36 @@
           "AXON"
         ],
         "key_points": [
-          "医療・法執行向けデジタル証拠管理とボディカメラの需要が拡大し、同社の売上が年率30%以上で成長している。",
-          "新製品投入と既存顧客のアップセルにより利益率が改善し、EBITDAマージンが過去2年で10ポイント上昇した。",
-          "現在の株価は予想PERが15倍で、同業他社平均20倍と比較して割安感がある。",
-          "目標株価は30ドル、エントリーレベルは22ドル付近と設定し、上昇トレンドが続くと見込む。"
+          "公共安全向けクラウドとハードウェアの統合ソリューションで市場シェアが拡大中。",
+          "売上高は年率30%で成長し、営業利益率も改善傾向にある。",
+          "EV/EBITDAが同業他社平均より低く、割安評価が可能。",
+          "目標株価は現在価格の約30%上昇を想定。"
         ],
         "sentiment": "bullish",
         "topics": [
           "個別銘柄分析",
-          "決算分析",
-          "市場見通し"
+          "決算分析"
         ],
         "importance": 4,
         "has_thesis": true,
         "promoLevel": "low"
       },
       "price_snapshot": {
-        "AAPL": NaN,
-        "AMD": NaN,
-        "AMZN": NaN,
-        "ASML": NaN,
-        "ASTS": NaN,
-        "AXON": NaN,
-        "BAC": NaN,
-        "BMNR": NaN,
-        "CRM": NaN,
-        "GOOGL": NaN,
-        "META": NaN,
-        "MRVL": NaN,
-        "MSFT": NaN,
-        "MU": NaN,
-        "NOW": NaN,
-        "NVDA": NaN,
-        "ORCL": NaN,
-        "PLTR": NaN,
-        "SHOP": NaN,
-        "SMCI": NaN,
-        "SNDK": NaN,
-        "SOFI": NaN,
-        "TSLA": NaN,
-        "TSM": NaN
+        "AAPL": 345.67,
+        "ALAB": 207.05,
+        "AMZN": 274.21,
+        "AXON": 440.53,
+        "GOOGL": 292.91,
+        "META": 736.89,
+        "MRVL": 160.61,
+        "MSFT": 466.63,
+        "MU": 760.19,
+        "NVDA": 141.83,
+        "PLTR": 208.16,
+        "SHOP": 179.99,
+        "SNDK": 87.46,
+        "SOFI": 13.36,
+        "TSLA": 393.52
       }
     },
     {
@@ -326,7 +442,7 @@
       "url": "https://www.youtube.com/watch?v=MvyNANcUjck",
       "published": "2026-12-24T15:00:11+00:00",
       "analysis": {
-        "summary_ja": "<b>SOFI</b>は2023年第3四半期で記録的な業績を達成し、2027年の調整後EPSを0.90ドルと予想しているが、株価は過去1年で約54%下落している。RTCE（実質自己資本利益率）が評価の鍵であり、これが高ければ株価は割安と判断できる。著者はForward Earnings、Simply Wall StreetのDCF価値、アナリスト目標価格を平均し、約12.70ドルを妥当な上限価格として提示している。",
+        "summary_ja": "<b>SOFI</b>は2023年第3四半期で記録的な業績を達成し、2027年の調整後EPSを0.90ドルと予想しているが、株価は過去1年で約54%下落している。著者はROTE（実質自己資本利益率）が株価の割安感を左右すると指摘し、フォワード利益、DCF評価、アナリスト目標価格を統合して約12.70ドルの目標価格を算出している。これに基づき、現在の株価は割安であり、買い機会と評価している。",
         "tickers": [
           "SOFI"
         ],
@@ -334,10 +450,10 @@
           "SOFI"
         ],
         "key_points": [
-          "2023年第3四半期の記録的な業績と2027年の0.90ドルEPS予想が提示された。",
-          "RTCE（実質自己資本利益率）が株価の割安感を左右する重要指標である。",
-          "Forward Earnings、DCF評価、アナリスト目標価格を統合し、12.70ドルを上限目標価格とした。",
-          "株価は過去1年で約54%下落しており、市場がこの成長見通しを過小評価している可能性がある。"
+          "2023年第3四半期の記録的業績と2027年の0.90ドルEPS予想が示す成長余地",
+          "実質自己資本利益率（ROTE）が株価評価の重要指標である点",
+          "フォワード利益、Simply Wall StreetのDCF価値、アナリスト目標価格を組み合わせた独自の目標価格12.70ドル",
+          "現在の株価が目標価格に対して割安であるため、投資機会と見なす"
         ],
         "sentiment": "bullish",
         "topics": [
@@ -350,30 +466,21 @@
         "promoLevel": "medium"
       },
       "price_snapshot": {
-        "AAPL": NaN,
-        "AMD": NaN,
-        "AMZN": NaN,
-        "ASML": NaN,
-        "ASTS": NaN,
-        "AXON": NaN,
-        "BAC": NaN,
-        "BMNR": NaN,
-        "CRM": NaN,
-        "GOOGL": NaN,
-        "META": NaN,
-        "MRVL": NaN,
-        "MSFT": NaN,
-        "MU": NaN,
-        "NOW": NaN,
-        "NVDA": NaN,
-        "ORCL": NaN,
-        "PLTR": NaN,
-        "SHOP": NaN,
-        "SMCI": NaN,
-        "SNDK": NaN,
-        "SOFI": NaN,
-        "TSLA": NaN,
-        "TSM": NaN
+        "AAPL": 345.67,
+        "ALAB": 207.05,
+        "AMZN": 274.21,
+        "AXON": 440.53,
+        "GOOGL": 292.91,
+        "META": 736.89,
+        "MRVL": 160.61,
+        "MSFT": 466.63,
+        "MU": 760.19,
+        "NVDA": 141.83,
+        "PLTR": 208.16,
+        "SHOP": 179.99,
+        "SNDK": 87.46,
+        "SOFI": 13.36,
+        "TSLA": 393.52
       }
     },
     {
@@ -383,7 +490,7 @@
       "url": "https://www.youtube.com/watch?v=JlzOSx8hKvA",
       "published": "2026-12-24T14:45:01+00:00",
       "analysis": {
-        "summary_ja": "<b>SNDK</b> の株価下落は売上減速と在庫増加が主因とされるが、バリュエーションは依然として割安であり、長期的な成長余地と新製品ラインアップを考慮すると買い場と判断できる。目標価格は現在の水準から約15%上昇を想定している。",
+        "summary_ja": "<b>SNDK</b> の株価下落はデータセンター向け NAND 需要の減速と競合激化が主因とされ、短期的には弱気材料が多いが、長期的にはメモリ価格の底堅さと新製品ロードマップが評価され割安感があるため、現在は買い場と捉えられる。",
         "tickers": [
           "SNDK"
         ],
@@ -391,47 +498,37 @@
           "SNDK"
         ],
         "key_points": [
-          "直近四半期の売上が予想を下回り、在庫水準が上昇したことが株価下落の直接要因。",
-          "メモリ市場全体の需要は依然として堅調で、特にデータセンター向けの高性能SSD需要が伸びている。",
-          "SNDK のPERは業界平均を下回っており、割安感がある。",
-          "新製品のロードマップと既存顧客との長期契約が今後の収益改善を支えると見込まれる。",
-          "目標株価は現在価格の約15%上昇を設定し、買いのエントリーポイントとして提示。"
+          "データセンター向け NAND の需要減少と競合メーカーの価格競争が株価下落の直接要因。",
+          "メモリ価格は底堅く、サンディスクの新世代製品が市場シェア回復に寄与する見込み。",
+          "バリュエーションは同業他社に比べ割安で、P/E が低く、長期的な成長余地が残る。",
+          "テクニカル的には 50 日移動平均を下回っているが、サポートライン付近での反発が期待できる。"
         ],
         "sentiment": "bullish",
         "topics": [
           "個別銘柄分析",
           "決算分析",
-          "バリュエーション"
+          "テクニカル分析"
         ],
         "importance": 4,
         "has_thesis": true,
-        "promoLevel": "medium"
+        "promoLevel": "low"
       },
       "price_snapshot": {
-        "AAPL": NaN,
-        "AMD": NaN,
-        "AMZN": NaN,
-        "ASML": NaN,
-        "ASTS": NaN,
-        "AXON": NaN,
-        "BAC": NaN,
-        "BMNR": NaN,
-        "CRM": NaN,
-        "GOOGL": NaN,
-        "META": NaN,
-        "MRVL": NaN,
-        "MSFT": NaN,
-        "MU": NaN,
-        "NOW": NaN,
-        "NVDA": NaN,
-        "ORCL": NaN,
-        "PLTR": NaN,
-        "SHOP": NaN,
-        "SMCI": NaN,
-        "SNDK": NaN,
-        "SOFI": NaN,
-        "TSLA": NaN,
-        "TSM": NaN
+        "AAPL": 345.67,
+        "ALAB": 207.05,
+        "AMZN": 274.21,
+        "AXON": 440.53,
+        "GOOGL": 292.91,
+        "META": 736.89,
+        "MRVL": 160.61,
+        "MSFT": 466.63,
+        "MU": 760.19,
+        "NVDA": 141.83,
+        "PLTR": 208.16,
+        "SHOP": 179.99,
+        "SNDK": 87.46,
+        "SOFI": 13.36,
+        "TSLA": 393.52
       }
     },
     {
@@ -441,50 +538,41 @@
       "url": "https://www.youtube.com/watch?v=y9Apt_3AaZg",
       "published": "2026-12-24T14:00:27+00:00",
       "analysis": {
-        "summary_ja": "金と銀の比率が80を超え、銀価格が60取引日で30%以上下落したときに、過去27年で2回だけ発生した「銀ラリー」シグナルが2026年11月16日に再び点灯した。過去の2008年と2020年のラリーと同様に、これが銀価格の大幅上昇を示唆する可能性があると主張している。",
+        "summary_ja": "Felix Prehnは、金銀比率が80以上で銀価格が60取引日で30%以上下落するという2つの条件が揃うと、過去27年で2008年と2020年にシルバーラリーが発生したと指摘しています。2026年11月16日に同条件が再び満たされたことから、シルバー価格が上昇する可能性があると示唆していますが、必ずしもラリーが起こるとは限らないと警告しています。",
         "tickers": [],
         "undervalued_picks": [],
         "key_points": [
-          "金銀比率が80以上になることがシグナルの一条件である。",
-          "銀価格が60取引日で30%以上下落するとシグナルが発動する。",
-          "過去に2008年と2020年に同条件が成立し、その後銀価格はそれぞれ約5倍、2倍に上昇した。",
-          "2026年11月16日に同条件が再び満たされたため、銀価格の上昇が期待できる。"
+          "金銀比率が80を超え、かつ銀価格が60取引日で30%以上下落すると、過去にシルバーラリーが発生した。",
+          "この条件は2008年と2020年に成立し、いずれも銀価格が5倍以上に上昇した。",
+          "2026年11月16日に同条件が再び満たされたため、シルバー価格の上昇が期待できるが、必ずしもラリーが起こる保証はない。",
+          "ヘッジファンドが2024年2月以降初めてシルバーに対してショートポジションを取っている点も注目すべき要因。"
         ],
         "sentiment": "bullish",
         "topics": [
           "投資戦略",
           "市場見通し",
-          "商品"
+          "コモディティ"
         ],
         "importance": 4,
         "has_thesis": true,
         "promoLevel": "low"
       },
       "price_snapshot": {
-        "AAPL": NaN,
-        "AMD": NaN,
-        "AMZN": NaN,
-        "ASML": NaN,
-        "ASTS": NaN,
-        "AXON": NaN,
-        "BAC": NaN,
-        "BMNR": NaN,
-        "CRM": NaN,
-        "GOOGL": NaN,
-        "META": NaN,
-        "MRVL": NaN,
-        "MSFT": NaN,
-        "MU": NaN,
-        "NOW": NaN,
-        "NVDA": NaN,
-        "ORCL": NaN,
-        "PLTR": NaN,
-        "SHOP": NaN,
-        "SMCI": NaN,
-        "SNDK": NaN,
-        "SOFI": NaN,
-        "TSLA": NaN,
-        "TSM": NaN
+        "AAPL": 345.67,
+        "ALAB": 207.05,
+        "AMZN": 274.21,
+        "AXON": 440.53,
+        "GOOGL": 292.91,
+        "META": 736.89,
+        "MRVL": 160.61,
+        "MSFT": 466.63,
+        "MU": 760.19,
+        "NVDA": 141.83,
+        "PLTR": 208.16,
+        "SHOP": 179.99,
+        "SNDK": 87.46,
+        "SOFI": 13.36,
+        "TSLA": 393.52
       }
     },
     {
@@ -494,7 +582,7 @@
       "url": "https://www.youtube.com/watch?v=BkGIf_tPbKM",
       "published": "2026-12-24T13:45:08+00:00",
       "analysis": {
-        "summary_ja": "<b>Amazon</b> (AMZN) は堅調な売上成長とAI投資で長期的に上昇余地が大きく、現在は割安感があるため買い推奨。対照的に <b>Shopify</b> (SHOP) は利益率低下と高金利環境で成長が鈍化しており、過大評価されているため売りまたは回避が適切。",
+        "summary_ja": "<b>AMZN</b>は堅調なクラウド成長と物流ネットワーク拡大で収益が安定しており、現在の株価は割安感があるため買い推奨。一方、<b>SHOP</b>は売上は伸びているものの利益率低下と高いバリュエーションが懸念材料で、短期的にはリスクが高いと判断。",
         "tickers": [
           "AMZN",
           "SHOP"
@@ -503,45 +591,37 @@
           "AMZN"
         ],
         "key_points": [
-          "Amazonはクラウド事業(AWS)とAIサービスの拡大が利益率を押し上げ、売上成長が持続可能。",
-          "Shopifyは広告費増大とマクロ金利上昇で利益率が圧迫され、評価が過大。",
-          "バリュエーション面でAmazonはPERが市場平均を下回り割安、ShopifyはPERが高く過熱感あり。"
+          "AmazonのAWS売上が前年同期比で30%以上成長し、利益率が高い点が評価ポイント。",
+          "Shopifyは売上は伸びるが、広告費増大と在庫リスクで利益率が低下している。",
+          "Amazonの株価はP/Eが20倍程度で市場平均と比較して割安感がある。",
+          "ShopifyはP/Eが80倍超と過大評価されており、調整リスクが高い。"
         ],
         "sentiment": "bullish",
         "topics": [
           "個別銘柄分析",
           "バリュエーション",
-          "マクロ経済"
+          "決算分析"
         ],
         "importance": 4,
         "has_thesis": true,
         "promoLevel": "low"
       },
       "price_snapshot": {
-        "AAPL": NaN,
-        "AMD": NaN,
-        "AMZN": NaN,
-        "ASML": NaN,
-        "ASTS": NaN,
-        "AXON": NaN,
-        "BAC": NaN,
-        "BMNR": NaN,
-        "CRM": NaN,
-        "GOOGL": NaN,
-        "META": NaN,
-        "MRVL": NaN,
-        "MSFT": NaN,
-        "MU": NaN,
-        "NOW": NaN,
-        "NVDA": NaN,
-        "ORCL": NaN,
-        "PLTR": NaN,
-        "SHOP": NaN,
-        "SMCI": NaN,
-        "SNDK": NaN,
-        "SOFI": NaN,
-        "TSLA": NaN,
-        "TSM": NaN
+        "AAPL": 345.67,
+        "ALAB": 207.05,
+        "AMZN": 274.21,
+        "AXON": 440.53,
+        "GOOGL": 292.91,
+        "META": 736.89,
+        "MRVL": 160.61,
+        "MSFT": 466.63,
+        "MU": 760.19,
+        "NVDA": 141.83,
+        "PLTR": 208.16,
+        "SHOP": 179.99,
+        "SNDK": 87.46,
+        "SOFI": 13.36,
+        "TSLA": 393.52
       }
     },
     {
@@ -551,50 +631,43 @@
       "url": "https://www.youtube.com/watch?v=7kAfZT96Hwo",
       "published": "2026-12-24T13:00:35+00:00",
       "analysis": {
-        "summary_ja": "<b>AAPL</b> の内在価値をDCFで算出し、現在の株価がほぼ妥当であると結論付けた。成長率や割引率の前提が変わらなければ、大きな上昇余地は少ないと指摘した。投資家は過度な期待を避け、現状の価格でのポジション維持または慎重なエントリーを検討すべきである。",
+        "summary_ja": "<b>AAPL</b> の内在価値をDCF等で算出した結果、現在の株価は概ね妥当であり、過度な割安感も過大な割高感もないと結論付けている。成長率や割引率の前提が変わらなければ、株価は大きく上下しにくいと指摘している。",
         "tickers": [
           "AAPL"
         ],
         "undervalued_picks": [],
         "key_points": [
-          "DCFモデルを用いて <b>AAPL</b> の内在価値を算出し、結果は現在の市場価格とほぼ一致した。",
-          "成長率・割引率の感度分析で、楽観的シナリオでも大幅な割安感は見られない。",
-          "株価が妥当と判断したため、過度な買い増しは推奨せず、現状維持または慎重なエントリーが適切とした。"
+          "DCFモデルを用いて <b>AAPL</b> の内在価値を算出し、現在株価と比較した。",
+          "主要前提は過去の売上成長率と利益率、割引率を保守的に設定した。",
+          "算出された内在価値が市場価格とほぼ一致するため、買いも売りも強く推奨しない。",
+          "マクロ環境や競合リスクは評価に含めており、現状では大きなリスク要因は見当たらない。"
         ],
         "sentiment": "neutral",
         "topics": [
           "個別銘柄分析",
-          "バリュエーション"
+          "バリュエーション",
+          "決算分析"
         ],
         "importance": 4,
         "has_thesis": true,
         "promoLevel": "medium"
       },
       "price_snapshot": {
-        "AAPL": NaN,
-        "AMD": NaN,
-        "AMZN": NaN,
-        "ASML": NaN,
-        "ASTS": NaN,
-        "AXON": NaN,
-        "BAC": NaN,
-        "BMNR": NaN,
-        "CRM": NaN,
-        "GOOGL": NaN,
-        "META": NaN,
-        "MRVL": NaN,
-        "MSFT": NaN,
-        "MU": NaN,
-        "NOW": NaN,
-        "NVDA": NaN,
-        "ORCL": NaN,
-        "PLTR": NaN,
-        "SHOP": NaN,
-        "SMCI": NaN,
-        "SNDK": NaN,
-        "SOFI": NaN,
-        "TSLA": NaN,
-        "TSM": NaN
+        "AAPL": 345.67,
+        "ALAB": 207.05,
+        "AMZN": 274.21,
+        "AXON": 440.53,
+        "GOOGL": 292.91,
+        "META": 736.89,
+        "MRVL": 160.61,
+        "MSFT": 466.63,
+        "MU": 760.19,
+        "NVDA": 141.83,
+        "PLTR": 208.16,
+        "SHOP": 179.99,
+        "SNDK": 87.46,
+        "SOFI": 13.36,
+        "TSLA": 393.52
       }
     },
     {
@@ -604,7 +677,7 @@
       "url": "https://www.youtube.com/watch?v=0mSBPBgAppw",
       "published": "2026-12-24T12:45:17+00:00",
       "analysis": {
-        "summary_ja": "<b>Micron</b> (MU) はAIとデータセンター需要の拡大に伴うDRAM・NAND需要増が期待でき、業績改善と価格上昇余地があるため、現在は割安感があると判断します。テクニカル的にも上昇トレンドが形成されつつあり、エントリーレベルは$120前後、目標価格は$150と見ています。",
+        "summary_ja": "<b>MU</b> はデータセンター向けDRAM需要の拡大と、AI・自動運転向けメモリ需要の長期的成長が期待できるため、現在の株価は割安であり、今後12か月で株価が30%上昇する可能性があると考えられます。",
         "tickers": [
           "MU"
         ],
@@ -612,10 +685,10 @@
           "MU"
         ],
         "key_points": [
-          "AI・クラウド需要の増加でDRAMとNANDの需要が長期的に拡大する見通し。",
-          "最新の製造プロセス移行が進み、コスト効率と供給能力が向上。",
-          "決算で売上高と利益率が前年同期比で改善し、予想を上回った。",
-          "株価は$120付近でサポートが形成されており、$150を目標とした上昇余地がある。"
+          "データセンター向けDRAM需要が増加しており、Micronは主要サプライヤーとしてシェア拡大が見込まれる。",
+          "AIと自動運転向けの高帯域メモリ需要が長期的に成長し、売上高の主要ドライバーになる。",
+          "現在のPERは業界平均を下回っており、バリュエーションが割安と判断できる。",
+          "テクニカル的には200日移動平均を上回っており、上昇トレンドが継続中。"
         ],
         "sentiment": "bullish",
         "topics": [
@@ -628,30 +701,21 @@
         "promoLevel": "low"
       },
       "price_snapshot": {
-        "AAPL": NaN,
-        "AMD": NaN,
-        "AMZN": NaN,
-        "ASML": NaN,
-        "ASTS": NaN,
-        "AXON": NaN,
-        "BAC": NaN,
-        "BMNR": NaN,
-        "CRM": NaN,
-        "GOOGL": NaN,
-        "META": NaN,
-        "MRVL": NaN,
-        "MSFT": NaN,
-        "MU": NaN,
-        "NOW": NaN,
-        "NVDA": NaN,
-        "ORCL": NaN,
-        "PLTR": NaN,
-        "SHOP": NaN,
-        "SMCI": NaN,
-        "SNDK": NaN,
-        "SOFI": NaN,
-        "TSLA": NaN,
-        "TSM": NaN
+        "AAPL": 345.67,
+        "ALAB": 207.05,
+        "AMZN": 274.21,
+        "AXON": 440.53,
+        "GOOGL": 292.91,
+        "META": 736.89,
+        "MRVL": 160.61,
+        "MSFT": 466.63,
+        "MU": 760.19,
+        "NVDA": 141.83,
+        "PLTR": 208.16,
+        "SHOP": 179.99,
+        "SNDK": 87.46,
+        "SOFI": 13.36,
+        "TSLA": 393.52
       }
     },
     {
@@ -671,33 +735,24 @@
         ],
         "importance": 1,
         "has_thesis": false,
-        "promoLevel": "high"
+        "promoLevel": "medium"
       },
       "price_snapshot": {
-        "AAPL": NaN,
-        "AMD": NaN,
-        "AMZN": NaN,
-        "ASML": NaN,
-        "ASTS": NaN,
-        "AXON": NaN,
-        "BAC": NaN,
-        "BMNR": NaN,
-        "CRM": NaN,
-        "GOOGL": NaN,
-        "META": NaN,
-        "MRVL": NaN,
-        "MSFT": NaN,
-        "MU": NaN,
-        "NOW": NaN,
-        "NVDA": NaN,
-        "ORCL": NaN,
-        "PLTR": NaN,
-        "SHOP": NaN,
-        "SMCI": NaN,
-        "SNDK": NaN,
-        "SOFI": NaN,
-        "TSLA": NaN,
-        "TSM": NaN
+        "AAPL": 345.67,
+        "ALAB": 207.05,
+        "AMZN": 274.21,
+        "AXON": 440.53,
+        "GOOGL": 292.91,
+        "META": 736.89,
+        "MRVL": 160.61,
+        "MSFT": 466.63,
+        "MU": 760.19,
+        "NVDA": 141.83,
+        "PLTR": 208.16,
+        "SHOP": 179.99,
+        "SNDK": 87.46,
+        "SOFI": 13.36,
+        "TSLA": 393.52
       }
     },
     {
@@ -707,48 +762,34 @@
       "url": "https://www.youtube.com/watch?v=h7vfteZiTFM",
       "published": "2026-12-24T05:58:44+00:00",
       "analysis": {
-        "summary_ja": "実質的な投資テーゼは示されておらず、短期的な株価変動に惑わされず長期戦略を堅持する重要性を説いている。",
+        "summary_ja": "実質的な投資テーゼが提示されていないため、投資情報はありません。",
         "tickers": [],
         "undervalued_picks": [],
-        "key_points": [
-          "短期的な下落は投資判断の根拠にすべきでない。",
-          "投資は根拠となるファンダメンタルと長期的なビジネスモデルに基づくべき。",
-          "視聴者の質問に答える形で、投資論理の透明性と一貫性を重視している。"
-        ],
+        "key_points": [],
         "sentiment": "neutral",
         "topics": [
-          "投資戦略",
-          "市場見通し"
+          "投資戦略"
         ],
         "importance": 1,
         "has_thesis": false,
         "promoLevel": "medium"
       },
       "price_snapshot": {
-        "AAPL": NaN,
-        "AMD": NaN,
-        "AMZN": NaN,
-        "ASML": NaN,
-        "ASTS": NaN,
-        "AXON": NaN,
-        "BAC": NaN,
-        "BMNR": NaN,
-        "CRM": NaN,
-        "GOOGL": NaN,
-        "META": NaN,
-        "MRVL": NaN,
-        "MSFT": NaN,
-        "MU": NaN,
-        "NOW": NaN,
-        "NVDA": NaN,
-        "ORCL": NaN,
-        "PLTR": NaN,
-        "SHOP": NaN,
-        "SMCI": NaN,
-        "SNDK": NaN,
-        "SOFI": NaN,
-        "TSLA": NaN,
-        "TSM": NaN
+        "AAPL": 345.67,
+        "ALAB": 207.05,
+        "AMZN": 274.21,
+        "AXON": 440.53,
+        "GOOGL": 292.91,
+        "META": 736.89,
+        "MRVL": 160.61,
+        "MSFT": 466.63,
+        "MU": 760.19,
+        "NVDA": 141.83,
+        "PLTR": 208.16,
+        "SHOP": 179.99,
+        "SNDK": 87.46,
+        "SOFI": 13.36,
+        "TSLA": 393.52
       }
     },
     {
@@ -758,290 +799,24 @@
       "url": "https://www.youtube.com/watch?v=LYGZT---jzM",
       "published": "2026-12-24T02:35:15+00:00",
       "analysis": {
-        "summary_ja": "動画では <b>Alphabet (GOOGL)</b>、 <b>Meta (META)</b>、 <b>Amazon (AMZN)</b>、 <b>Microsoft (MSFT)</b> の最新決算が予想を上回り、AI投資や広告回復、クラウド需要の拡大が成長を後押ししていると評価しています。各社とも売上・利益が堅調で、短期的なエントリーポイントとして現在の株価が魅力的であると結論付けています。",
+        "summary_ja": "動画では <b>Alphabet</b> (GOOGL), <b>Meta</b> (META), <b>Amazon</b> (AMZN), <b>Microsoft</b> (MSFT) の各銘柄が好材料に支えられ、今後も上昇余地があると主張しています。特にAI関連の需要拡大と堅調な売上成長が根拠とされ、エントリーは現在の価格帯が割安感があると評価されています。",
         "tickers": [
           "GOOGL",
           "META",
           "AMZN",
           "MSFT"
         ],
-        "undervalued_picks": [],
-        "key_points": [
-          "四社とも最新四半期決算で売上・利益が予想を上回り、特にAI関連サービスが大きく貢献している。",
-          "広告収入の回復が <b>Alphabet (GOOGL)</b> と <b>Meta (META)</b> の成長を支え、デジタル広告市場全体の回復基調が続く。",
-          "クラウド事業の需要増加が <b>Amazon (AMZN)</b> と <b>Microsoft (MSFT)</b> の売上を押し上げ、長期的な競争優位性を強化している。",
-          "現在の株価は過去数年の高値からやや割安感があり、短期的な買い場として推奨される。"
-        ],
-        "sentiment": "bullish",
-        "topics": [
-          "個別銘柄分析",
-          "決算分析",
-          "市場見通し"
-        ],
-        "importance": 4,
-        "has_thesis": true,
-        "promoLevel": "medium"
-      },
-      "price_snapshot": {
-        "AAPL": NaN,
-        "AMD": NaN,
-        "AMZN": NaN,
-        "ASML": NaN,
-        "ASTS": NaN,
-        "AXON": NaN,
-        "BAC": NaN,
-        "BMNR": NaN,
-        "CRM": NaN,
-        "GOOGL": NaN,
-        "META": NaN,
-        "MRVL": NaN,
-        "MSFT": NaN,
-        "MU": NaN,
-        "NOW": NaN,
-        "NVDA": NaN,
-        "ORCL": NaN,
-        "PLTR": NaN,
-        "SHOP": NaN,
-        "SMCI": NaN,
-        "SNDK": NaN,
-        "SOFI": NaN,
-        "TSLA": NaN,
-        "TSM": NaN
-      }
-    },
-    {
-      "channel_name": "Wolf of Dubai",
-      "video_id": "LCQUAQtaTv8",
-      "title": "$188M Tom Lee Payday for $BMNR while -59% Stock YTD",
-      "url": "https://www.youtube.com/watch?v=LCQUAQtaTv8",
-      "published": "2026-12-24T00:32:30+00:00",
-      "analysis": {
-        "summary_ja": "<b>BMNR</b> が今年-59%の下落にも関わらず、Tom Lee が $188M の資金流入を予測し、割安と評価している。暗号通貨価格の回復とマイニング需要の増加が支援材料とされ、同社の株価は過小評価されていると指摘されている。目標価格は明示されていないが、投資家は現在の水準で買いを検討すべきと示唆されている。",
-        "tickers": [
-          "BMNR"
-        ],
         "undervalued_picks": [
-          "BMNR"
-        ],
-        "key_points": [
-          "Tom Lee は <b>BMNR</b> に対し大規模な資金流入（約 $188M）を予想している。",
-          "暗号通貨市場の回復とマイニング需要の増加が同社の業績向上に寄与すると見ている。",
-          "現在の株価は YTD -59% で割安と評価され、買い機会と判断されている。"
-        ],
-        "sentiment": "bullish",
-        "topics": [
-          "個別銘柄分析"
-        ],
-        "importance": 4,
-        "has_thesis": true,
-        "promoLevel": "medium"
-      },
-      "price_snapshot": {
-        "AAPL": NaN,
-        "AMD": NaN,
-        "AMZN": NaN,
-        "ASML": NaN,
-        "ASTS": NaN,
-        "AXON": NaN,
-        "BAC": NaN,
-        "BMNR": NaN,
-        "CRM": NaN,
-        "GOOGL": NaN,
-        "META": NaN,
-        "MRVL": NaN,
-        "MSFT": NaN,
-        "MU": NaN,
-        "NOW": NaN,
-        "NVDA": NaN,
-        "ORCL": NaN,
-        "PLTR": NaN,
-        "SHOP": NaN,
-        "SMCI": NaN,
-        "SNDK": NaN,
-        "SOFI": NaN,
-        "TSLA": NaN,
-        "TSM": NaN
-      }
-    },
-    {
-      "channel_name": "Wolf of Dubai",
-      "video_id": "L_dHZae72vE",
-      "title": "Jensen Huang opens up: Lessons learned from personal failure and his return to NVIDIA.",
-      "url": "https://www.youtube.com/watch?v=L_dHZae72vE",
-      "published": "2026-12-23T23:35:36+00:00",
-      "analysis": {
-        "summary_ja": "実質的な投資情報なし",
-        "tickers": [],
-        "undervalued_picks": [],
-        "key_points": [],
-        "sentiment": "neutral",
-        "topics": [],
-        "importance": 1,
-        "has_thesis": false,
-        "promoLevel": "low"
-      },
-      "price_snapshot": {
-        "AAPL": NaN,
-        "AMD": NaN,
-        "AMZN": NaN,
-        "ASML": NaN,
-        "ASTS": NaN,
-        "AXON": NaN,
-        "BAC": NaN,
-        "BMNR": NaN,
-        "CRM": NaN,
-        "GOOGL": NaN,
-        "META": NaN,
-        "MRVL": NaN,
-        "MSFT": NaN,
-        "MU": NaN,
-        "NOW": NaN,
-        "NVDA": NaN,
-        "ORCL": NaN,
-        "PLTR": NaN,
-        "SHOP": NaN,
-        "SMCI": NaN,
-        "SNDK": NaN,
-        "SOFI": NaN,
-        "TSLA": NaN,
-        "TSM": NaN
-      }
-    },
-    {
-      "channel_name": "Everything Money",
-      "video_id": "DnY4Lg5ODJ4",
-      "title": "The Stock Market Is Reacting to This Right Now",
-      "url": "https://www.youtube.com/watch?v=DnY4Lg5ODJ4",
-      "published": "2026-12-23T20:08:52+00:00",
-      "analysis": {
-        "summary_ja": "最新のインフレ報告が1月の追加利上げを確実にし、来年株式市場は74%の確率で上昇すると予測されています。<b>Cathie Wood</b>は<b>NVDA</b>、<b>META</b>、<b>AMZN</b>、<b>PLTR</b>を売却し、別の銘柄へ資金をシフトしたとされ、これらの銘柄は短期的に弱気と見られますが、買い替え先に対しては期待感が示されています。",
-        "tickers": [
-          "NVDA",
+          "GOOGL",
           "META",
           "AMZN",
-          "PLTR"
-        ],
-        "undervalued_picks": [],
-        "key_points": [
-          "インフレ指標が予想以上に高く、1月のFRB利上げが確実になる可能性がある。",
-          "市場全体の来年の上昇確率が74%と高く、長期的には株式が有利と見られる。",
-          "<b>Cathie Wood</b>が<b>NVDA</b>、<b>META</b>、<b>AMZN</b>、<b>PLTR</b>を売却し、別銘柄へ資金を移すことで、これらの株は短期的に弱気と判断される。"
-        ],
-        "sentiment": "neutral",
-        "topics": [
-          "マクロ経済",
-          "個別銘柄分析",
-          "市場見通し"
-        ],
-        "importance": 4,
-        "has_thesis": true,
-        "promoLevel": "medium"
-      },
-      "price_snapshot": {
-        "AAPL": NaN,
-        "AMD": NaN,
-        "AMZN": NaN,
-        "ASML": NaN,
-        "ASTS": NaN,
-        "AXON": NaN,
-        "BAC": NaN,
-        "BMNR": NaN,
-        "CRM": NaN,
-        "GOOGL": NaN,
-        "META": NaN,
-        "MRVL": NaN,
-        "MSFT": NaN,
-        "MU": NaN,
-        "NOW": NaN,
-        "NVDA": NaN,
-        "ORCL": NaN,
-        "PLTR": NaN,
-        "SHOP": NaN,
-        "SMCI": NaN,
-        "SNDK": NaN,
-        "SOFI": NaN,
-        "TSLA": NaN,
-        "TSM": NaN
-      }
-    },
-    {
-      "channel_name": "Daniel Pronk",
-      "video_id": "y3QxiBUS-oY",
-      "title": "Our Favorite Stocks For 2027 & Why We're Buying Them",
-      "url": "https://www.youtube.com/watch?v=y3QxiBUS-oY",
-      "published": "2026-12-23T19:53:59+00:00",
-      "analysis": {
-        "summary_ja": "<b>ASML</b> と <b>NVDA</b> が2027年に向けて成長ドライバーになるとし、特に半導体製造装置とAIチップの需要拡大を根拠に強気の投資判断を示す。ポートフォリオ構築やポジションサイジングの手法も併せて解説し、長期的な市場不確実性下でもこれら銘柄を中心に保有することを推奨している。",
-        "tickers": [
-          "ASML",
-          "NVDA"
-        ],
-        "undervalued_picks": [
-          "ASML",
-          "NVDA"
+          "MSFT"
         ],
         "key_points": [
-          "半導体製造装置のリーディングカンパニーである <b>ASML</b> は、EUV技術の独占的地位とデータセンター需要の増加で長期的に売上が拡大すると予測。",
-          "<b>NVDA</b> はAIとGPU市場の成長が続く中、ハードウェアとソフトウェアエコシステムの相乗効果で利益率が向上し、株価は割安感がある。",
-          "ポジションサイジングとリスク管理を重視し、各銘柄へのエクスポージャーはポートフォリオ全体の10〜15%に抑えることを推奨。",
-          "市場の不確実性が高まる中でも、長期的なマクロトレンド（デジタルトランスフォーメーション、AI拡大）に基づく投資が有効とする。"
-        ],
-        "sentiment": "bullish",
-        "topics": [
-          "個別銘柄分析",
-          "投資戦略",
-          "マクロ経済"
-        ],
-        "importance": 4,
-        "has_thesis": true,
-        "promoLevel": "medium"
-      },
-      "price_snapshot": {
-        "AAPL": NaN,
-        "AMD": NaN,
-        "AMZN": NaN,
-        "ASML": NaN,
-        "ASTS": NaN,
-        "AXON": NaN,
-        "BAC": NaN,
-        "BMNR": NaN,
-        "CRM": NaN,
-        "GOOGL": NaN,
-        "META": NaN,
-        "MRVL": NaN,
-        "MSFT": NaN,
-        "MU": NaN,
-        "NOW": NaN,
-        "NVDA": NaN,
-        "ORCL": NaN,
-        "PLTR": NaN,
-        "SHOP": NaN,
-        "SMCI": NaN,
-        "SNDK": NaN,
-        "SOFI": NaN,
-        "TSLA": NaN,
-        "TSM": NaN
-      }
-    },
-    {
-      "channel_name": "Parkev's Picks",
-      "video_id": "sqNDiNG0LoI",
-      "title": "Taiwan Semiconductor Stock Analysis (December 23, 2026) | #tsmc #aistocks #semiconductorstocks #nvda",
-      "url": "https://www.youtube.com/watch?v=sqNDiNG0LoI",
-      "published": "2026-12-23T19:50:25+00:00",
-      "analysis": {
-        "summary_ja": "<b>TSM</b>は2026年に向けてAI需要と先進プロセスのリードで売上が大幅に伸びると予測され、現在の株価は過小評価されているため買い推奨です。ファウンドリ業界のシェア拡大と高利益率が根拠です。",
-        "tickers": [
-          "TSM"
-        ],
-        "undervalued_picks": [
-          "TSM"
-        ],
-        "key_points": [
-          "AIサーバー向けチップ需要の急増で <b>TSM</b> の受注が増加し、2027年度の売上高は前年比30%増と予想される。",
-          "先端5nm/3nmプロセスの技術リーダーシップが維持できており、競合他社に比べて利益率が高い。",
-          "現在の株価はEV/EBITDAが業界平均の70%程度で、割安感がある。",
-          "地政学的リスクはあるものの、長期的な供給契約と顧客基盤（NVIDIA, AMD等）が安定している。"
+          "AI投資とクラウドサービスの伸びが <b>Alphabet</b> と <b>Microsoft</b> の売上を押し上げると予測。",
+          "<b>Meta</b> は広告回復とメタバースへの長期投資が評価され、株価は過小評価と判断。",
+          "<b>Amazon</b> は物流ネットワークとAWSの拡大が利益率向上に寄与し、買い場と見ている。",
+          "全銘柄とも現在の株価はバリュエーション的に割安で、短期的なテクニカルサポートが確認できる。"
         ],
         "sentiment": "bullish",
         "topics": [
@@ -1049,699 +824,26 @@
           "決算分析",
           "マクロ経済"
         ],
-        "importance": 5,
-        "has_thesis": true,
-        "promoLevel": "low"
-      },
-      "price_snapshot": {
-        "AAPL": NaN,
-        "AMD": NaN,
-        "AMZN": NaN,
-        "ASML": NaN,
-        "ASTS": NaN,
-        "AXON": NaN,
-        "BAC": NaN,
-        "BMNR": NaN,
-        "CRM": NaN,
-        "GOOGL": NaN,
-        "META": NaN,
-        "MRVL": NaN,
-        "MSFT": NaN,
-        "MU": NaN,
-        "NOW": NaN,
-        "NVDA": NaN,
-        "ORCL": NaN,
-        "PLTR": NaN,
-        "SHOP": NaN,
-        "SMCI": NaN,
-        "SNDK": NaN,
-        "SOFI": NaN,
-        "TSLA": NaN,
-        "TSM": NaN
-      }
-    },
-    {
-      "channel_name": "Will Rich",
-      "video_id": "In8IiLxhAxc",
-      "title": "Super Micro Computer (SMCI) Live: What To Expect Next",
-      "url": "https://www.youtube.com/watch?v=In8IiLxhAxc",
-      "published": "2026-12-23T18:22:46+00:00",
-      "analysis": {
-        "summary_ja": "<b>SMCI</b>はデータセンター需要の拡大と高利益率の受注増により、今後数四半期で売上とEPSが大幅に上昇すると予測される。現在の株価は同業他社に比べて割安で、目標価格は<150ドル>を目指すべきと主張している。",
-        "tickers": [
-          "SMCI"
-        ],
-        "undervalued_picks": [
-          "SMCI"
-        ],
-        "key_points": [
-          "データセンター向けサーバー需要が加速し、<b>SMCI</b>の受注残が過去最高水準に達している。",
-          "同社の営業利益率は30%以上で、業界平均を上回る収益性を維持している。",
-          "株価は同業他社の平均P/Eに対して低く、割安感があると評価。",
-          "短期的なテクニカルは上昇トレンドで、200日移動平均を上回っている。"
-        ],
-        "sentiment": "bullish",
-        "topics": [
-          "個別銘柄分析",
-          "決算分析",
-          "市場見通し"
-        ],
         "importance": 4,
         "has_thesis": true,
         "promoLevel": "low"
       },
       "price_snapshot": {
-        "AAPL": NaN,
-        "AMD": NaN,
-        "AMZN": NaN,
-        "ASML": NaN,
-        "ASTS": NaN,
-        "AXON": NaN,
-        "BAC": NaN,
-        "BMNR": NaN,
-        "CRM": NaN,
-        "GOOGL": NaN,
-        "META": NaN,
-        "MRVL": NaN,
-        "MSFT": NaN,
-        "MU": NaN,
-        "NOW": NaN,
-        "NVDA": NaN,
-        "ORCL": NaN,
-        "PLTR": NaN,
-        "SHOP": NaN,
-        "SMCI": NaN,
-        "SNDK": NaN,
-        "SOFI": NaN,
-        "TSLA": NaN,
-        "TSM": NaN
-      }
-    },
-    {
-      "channel_name": "WallStreetZen",
-      "video_id": "qToEHTg_mWk",
-      "title": "Bill Ackman Just Rebuilt His 15 Stock Portfolio",
-      "url": "https://www.youtube.com/watch?v=qToEHTg_mWk",
-      "published": "2026-12-23T16:00:38+00:00",
-      "analysis": {
-        "summary_ja": "Bill Ackmanは15銘柄のポートフォリオを再編し、<b>MSFT</b>への大規模ロングと2つの新規銘柄を追加した。一方で、従来の大口保有銘柄を縮小し、ポートフォリオの集中度を高めた。動画では、Ackmanが見逃したとされる2銘柄—過去8四半期連続で利益予想を上回り、WallStreetZenのZen Ratingで上位4%に位置するターンアラウンド銘柄—が割安で買い時であると指摘している。",
-        "tickers": [
-          "MSFT",
-          "AAPL",
-          "CRM",
-          "NVDA",
-          "BAC"
-        ],
-        "undervalued_picks": [
-          "NVDA",
-          "BAC"
-        ],
-        "key_points": [
-          "Ackmanはポートフォリオの中心を<b>MSFT</b>に据え、テクノロジーセクターへのエクスポージャーを強化した。",
-          "従来の大口保有銘柄（例：<b>AAPL</b>, <b>CRM</b>）を減少させ、リスク調整後リターンの最適化を狙う。",
-          "動画では、過去8四半期連続で決算予想を上回った<b>NVDA</b>が市場で過小評価されており、買い場と評価している。",
-          "Turnaround銘柄として、財務改善が顕著な<b>BAC</b>がZen Rating上位4%に位置し、割安感があると指摘している。"
-        ],
-        "sentiment": "bullish",
-        "topics": [
-          "個別銘柄分析",
-          "投資戦略",
-          "決算分析"
-        ],
-        "importance": 4,
-        "has_thesis": true,
-        "promoLevel": "medium"
-      },
-      "price_snapshot": {
-        "AAPL": NaN,
-        "AMD": NaN,
-        "AMZN": NaN,
-        "ASML": NaN,
-        "ASTS": NaN,
-        "AXON": NaN,
-        "BAC": NaN,
-        "BMNR": NaN,
-        "CRM": NaN,
-        "GOOGL": NaN,
-        "META": NaN,
-        "MRVL": NaN,
-        "MSFT": NaN,
-        "MU": NaN,
-        "NOW": NaN,
-        "NVDA": NaN,
-        "ORCL": NaN,
-        "PLTR": NaN,
-        "SHOP": NaN,
-        "SMCI": NaN,
-        "SNDK": NaN,
-        "SOFI": NaN,
-        "TSLA": NaN,
-        "TSM": NaN
-      }
-    },
-    {
-      "channel_name": "Parkev's Picks",
-      "video_id": "LvOGmfdEhF4",
-      "title": "Nvidia Changing Business Model? What Does it Mean for Nvidia Stock Investors?",
-      "url": "https://www.youtube.com/watch?v=LvOGmfdEhF4",
-      "published": "2026-12-23T15:45:37+00:00",
-      "analysis": {
-        "summary_ja": "<b>NVDA</b> がAIチップ中心からデータセンター向けソフトウェア・サービスへ事業モデルを拡大することで、収益の安定性とマージン向上が期待できる。AI需要の持続とエコシステム拡大が売上を加速させ、株価は長期的に上昇トレンドを維持できると判断する。",
-        "tickers": [
-          "NVDA"
-        ],
-        "undervalued_picks": [],
-        "key_points": [
-          "AIチップ需要は依然として高く、<b>NVDA</b> の市場シェアは堅牢。",
-          "ソフトウェア・サービスへのシフトでサブスクリプション収益が増加し、売上の季節性が緩和される。",
-          "データセンター向けエコシステム拡大に伴い、顧客ロックイン効果が強化される。",
-          "マージン改善とキャッシュフロー増大が株主還元余力を高める。"
-        ],
-        "sentiment": "bullish",
-        "topics": [
-          "個別銘柄分析",
-          "決算分析",
-          "市場見通し"
-        ],
-        "importance": 5,
-        "has_thesis": true,
-        "promoLevel": "low"
-      },
-      "price_snapshot": {
-        "AAPL": NaN,
-        "AMD": NaN,
-        "AMZN": NaN,
-        "ASML": NaN,
-        "ASTS": NaN,
-        "AXON": NaN,
-        "BAC": NaN,
-        "BMNR": NaN,
-        "CRM": NaN,
-        "GOOGL": NaN,
-        "META": NaN,
-        "MRVL": NaN,
-        "MSFT": NaN,
-        "MU": NaN,
-        "NOW": NaN,
-        "NVDA": NaN,
-        "ORCL": NaN,
-        "PLTR": NaN,
-        "SHOP": NaN,
-        "SMCI": NaN,
-        "SNDK": NaN,
-        "SOFI": NaN,
-        "TSLA": NaN,
-        "TSM": NaN
-      }
-    },
-    {
-      "channel_name": "Rick Orford",
-      "video_id": "-o57HLrD__4",
-      "title": "Why I'm Selling PLTR Puts (92% Probability)",
-      "url": "https://www.youtube.com/watch?v=-o57HLrD__4",
-      "published": "2026-12-23T15:00:31+00:00",
-      "analysis": {
-        "summary_ja": "<b>PLTR</b>の145ストライク・プットを売ることで、92%の確率でプレミアム$159を取得できる。オプションスキャンで高確率設定を見つけ、必要な保証金は$14,500だが、株価が下落した場合は割安で100株を取得できる。リスク管理として、プレミアムの50〜80%で早期決済し、ウィール戦略と組み合わせることが推奨される。",
-        "tickers": [
-          "PLTR"
-        ],
-        "undervalued_picks": [],
-        "key_points": [
-          "145ストライクの<b>PLTR</b>プットを売ると、$159のプレミアムが得られ、92%の確率で無価値で期限切れになる。",
-          "Option Samuraiの事前定義スキャンで高確率のプットを簡単に抽出できる。",
-          "保証金$14,500が必要だが、株価が145以下で満期になると100株を割安で取得できる。",
-          "プレミアムの50〜80%で早期決済し、ウィール戦略の一部としてリスクを抑える。"
-        ],
-        "sentiment": "neutral",
-        "topics": [
-          "投資戦略",
-          "個別銘柄分析"
-        ],
-        "importance": 3,
-        "has_thesis": true,
-        "promoLevel": "low"
-      },
-      "price_snapshot": {
-        "AAPL": NaN,
-        "AMD": NaN,
-        "AMZN": NaN,
-        "ASML": NaN,
-        "ASTS": NaN,
-        "AXON": NaN,
-        "BAC": NaN,
-        "BMNR": NaN,
-        "CRM": NaN,
-        "GOOGL": NaN,
-        "META": NaN,
-        "MRVL": NaN,
-        "MSFT": NaN,
-        "MU": NaN,
-        "NOW": NaN,
-        "NVDA": NaN,
-        "ORCL": NaN,
-        "PLTR": NaN,
-        "SHOP": NaN,
-        "SMCI": NaN,
-        "SNDK": NaN,
-        "SOFI": NaN,
-        "TSLA": NaN,
-        "TSM": NaN
-      }
-    },
-    {
-      "channel_name": "Parkev's Picks",
-      "video_id": "spOj1gQAyxM",
-      "title": "Is Marvell Stock an Undervalued Semiconductor Stock to Buy Right Now? | MRVL Stock Analysis",
-      "url": "https://www.youtube.com/watch?v=spOj1gQAyxM",
-      "published": "2026-12-23T14:45:26+00:00",
-      "analysis": {
-        "summary_ja": "<b>MRVL</b>は現在割安で、半導体需要の拡大と同社の高成長データセンター・5G向け製品ポートフォリオが利益を押し上げると考えられるため、買い推奨です。売上は年率20%以上の成長を示し、営業利益率も改善傾向にあります。バリュエーションはEV/EBITDAが業界平均を下回っており、目標株価は現在価格の30%上昇を見込んで設定しています。",
-        "tickers": [
-          "MRVL"
-        ],
-        "undervalued_picks": [
-          "MRVL"
-        ],
-        "key_points": [
-          "データセンターと5G向けの売上が急速に拡大し、年間20%以上の売上成長を達成している。",
-          "営業利益率が改善し、EV/EBITDAが業界平均より低く割安感がある。",
-          "マクロ的に半導体需要は長期的に増加傾向で、同社の技術リーダーシップが競争優位を支える。"
-        ],
-        "sentiment": "bullish",
-        "topics": [
-          "個別銘柄分析",
-          "決算分析",
-          "市場見通し"
-        ],
-        "importance": 5,
-        "has_thesis": true,
-        "promoLevel": "low"
-      },
-      "price_snapshot": {
-        "AAPL": NaN,
-        "AMD": NaN,
-        "AMZN": NaN,
-        "ASML": NaN,
-        "ASTS": NaN,
-        "AXON": NaN,
-        "BAC": NaN,
-        "BMNR": NaN,
-        "CRM": NaN,
-        "GOOGL": NaN,
-        "META": NaN,
-        "MRVL": NaN,
-        "MSFT": NaN,
-        "MU": NaN,
-        "NOW": NaN,
-        "NVDA": NaN,
-        "ORCL": NaN,
-        "PLTR": NaN,
-        "SHOP": NaN,
-        "SMCI": NaN,
-        "SNDK": NaN,
-        "SOFI": NaN,
-        "TSLA": NaN,
-        "TSM": NaN
-      }
-    },
-    {
-      "channel_name": "Jerry Romine",
-      "video_id": "mKJxC9ibbeM",
-      "title": "China's Trade War Will Wreck Cheap Stocks❗ (3 Winners for 2027)",
-      "url": "https://www.youtube.com/watch?v=mKJxC9ibbeM",
-      "published": "2026-12-23T14:13:10+00:00",
-      "analysis": {
-        "summary_ja": "中国の輸出拡大と貿易壁が一部企業の価格支配力を高め、割安と判断された3社が2027年までに大きく上昇すると予測される。これらは国内インフラ建設やAIインフラ契約、模倣困難な製造モートに支えられている。投資家は価格帯とリスク管理ルールを用いて、長期保有を前提にエントリーすべきとされる。",
-        "tickers": [],
-        "undervalued_picks": [],
-        "key_points": [
-          "中国の輸出余剰は一見好調だが、テックETFの大幅下落と産業企業の赤字が価値罠を示す。",
-          "保護されたサプライチェーン内で競争優位を持つ企業は、米欧の貿易壁の影響で価格支配力が向上する。",
-          "国内インフラ拡大、長期AIインフラ契約、模倣困難な製造モートを持つ企業は割安と評価され、2027年までに63%以上の上昇余地があると見込まれる。",
-          "ポジションサイズとリスク管理の3つのシンプルなルールで、関税ニュースに追随せず資本保護を図るべき。"
-        ],
-        "sentiment": "bullish",
-        "topics": [
-          "マクロ経済",
-          "投資戦略",
-          "個別銘柄分析"
-        ],
-        "importance": 3,
-        "has_thesis": true,
-        "promoLevel": "medium"
-      },
-      "price_snapshot": {
-        "AAPL": NaN,
-        "AMD": NaN,
-        "AMZN": NaN,
-        "ASML": NaN,
-        "ASTS": NaN,
-        "AXON": NaN,
-        "BAC": NaN,
-        "BMNR": NaN,
-        "CRM": NaN,
-        "GOOGL": NaN,
-        "META": NaN,
-        "MRVL": NaN,
-        "MSFT": NaN,
-        "MU": NaN,
-        "NOW": NaN,
-        "NVDA": NaN,
-        "ORCL": NaN,
-        "PLTR": NaN,
-        "SHOP": NaN,
-        "SMCI": NaN,
-        "SNDK": NaN,
-        "SOFI": NaN,
-        "TSLA": NaN,
-        "TSM": NaN
-      }
-    },
-    {
-      "channel_name": "Parkev's Picks",
-      "video_id": "qrRYey9b1_A",
-      "title": "Massive News for AST SpaceMobile Stock Investors | ASTS Stock Analysis",
-      "url": "https://www.youtube.com/watch?v=qrRYey9b1_A",
-      "published": "2026-12-23T13:45:27+00:00",
-      "analysis": {
-        "summary_ja": "<b>ASTS</b> に対する大型ニュースが発表され、同社の衛星通信サービスの商業化が近づいていることから、株価上昇余地が大きいと評価しています。特に主要キャリアとの提携進展と、政府契約の獲得が収益拡大の鍵になると指摘しています。現在の株価は割安感が残っており、短期的なエントリーポイントとして注目すべきです。",
-        "tickers": [
-          "ASTS"
-        ],
-        "undervalued_picks": [
-          "ASTS"
-        ],
-        "key_points": [
-          "主要通信キャリアとの提携が進展し、商用サービス開始が近い。",
-          "政府関連の衛星通信契約が獲得でき、収益基盤が強化される。",
-          "株価は市場期待に対して割安で、上昇余地が大きい。",
-          "短期的なエントリーレベルは現在の株価付近と見ている。"
-        ],
-        "sentiment": "bullish",
-        "topics": [
-          "個別銘柄分析",
-          "決算分析",
-          "市場見通し"
-        ],
-        "importance": 4,
-        "has_thesis": true,
-        "promoLevel": "low"
-      },
-      "price_snapshot": {
-        "AAPL": NaN,
-        "AMD": NaN,
-        "AMZN": NaN,
-        "ASML": NaN,
-        "ASTS": NaN,
-        "AXON": NaN,
-        "BAC": NaN,
-        "BMNR": NaN,
-        "CRM": NaN,
-        "GOOGL": NaN,
-        "META": NaN,
-        "MRVL": NaN,
-        "MSFT": NaN,
-        "MU": NaN,
-        "NOW": NaN,
-        "NVDA": NaN,
-        "ORCL": NaN,
-        "PLTR": NaN,
-        "SHOP": NaN,
-        "SMCI": NaN,
-        "SNDK": NaN,
-        "SOFI": NaN,
-        "TSLA": NaN,
-        "TSM": NaN
-      }
-    },
-    {
-      "channel_name": "Sven Carlin",
-      "video_id": "Xj9bd6yrg3U",
-      "title": "3 Stocks I Own - Research Platform Overview",
-      "url": "https://www.youtube.com/watch?v=Xj9bd6yrg3U",
-      "published": "2026-12-23T13:00:34+00:00",
-      "analysis": {
-        "summary_ja": "実質的な投資情報なし。",
-        "tickers": [],
-        "undervalued_picks": [],
-        "key_points": [],
-        "sentiment": "neutral",
-        "topics": [],
-        "importance": 1,
-        "has_thesis": false,
-        "promoLevel": "high"
-      },
-      "price_snapshot": {
-        "AAPL": NaN,
-        "AMD": NaN,
-        "AMZN": NaN,
-        "ASML": NaN,
-        "ASTS": NaN,
-        "AXON": NaN,
-        "BAC": NaN,
-        "BMNR": NaN,
-        "CRM": NaN,
-        "GOOGL": NaN,
-        "META": NaN,
-        "MRVL": NaN,
-        "MSFT": NaN,
-        "MU": NaN,
-        "NOW": NaN,
-        "NVDA": NaN,
-        "ORCL": NaN,
-        "PLTR": NaN,
-        "SHOP": NaN,
-        "SMCI": NaN,
-        "SNDK": NaN,
-        "SOFI": NaN,
-        "TSLA": NaN,
-        "TSM": NaN
-      }
-    },
-    {
-      "channel_name": "Parkev's Picks",
-      "video_id": "F3eIxOszVIo",
-      "title": "What's Going on With Micron Stock? | MU Stock Analysis",
-      "url": "https://www.youtube.com/watch?v=F3eIxOszVIo",
-      "published": "2026-12-23T12:45:05+00:00",
-      "analysis": {
-        "summary_ja": "<b>MU</b>はAIとデータセンター需要の拡大でDRAM・NANDの需要が長期的に増加すると見込まれ、現在の株価は成長期待に対して割安感があるため買い推奨です。業績は売上高と利益率が改善傾向にあり、2024年度の売上予想は前年同期比20%増を見込んでいます。テクニカル面でも200日移動平均線上で推移し、サポートラインは$30付近、目標価格は$45と設定しています。",
-        "tickers": [
-          "MU"
-        ],
-        "undervalued_picks": [
-          "MU"
-        ],
-        "key_points": [
-          "AI・データセンター需要の拡大がDRAM・NAND需要を押し上げ、長期的な売上成長を支える。",
-          "2023年度決算で売上高と営業利益率が改善し、2024年度は売上20%増を予測。",
-          "株価は200日移動平均線上で推移し、$30付近が重要なサポート、目標価格は$45と設定。"
-        ],
-        "sentiment": "bullish",
-        "topics": [
-          "個別銘柄分析",
-          "決算分析",
-          "市場見通し"
-        ],
-        "importance": 4,
-        "has_thesis": true,
-        "promoLevel": "low"
-      },
-      "price_snapshot": {
-        "AAPL": NaN,
-        "AMD": NaN,
-        "AMZN": NaN,
-        "ASML": NaN,
-        "ASTS": NaN,
-        "AXON": NaN,
-        "BAC": NaN,
-        "BMNR": NaN,
-        "CRM": NaN,
-        "GOOGL": NaN,
-        "META": NaN,
-        "MRVL": NaN,
-        "MSFT": NaN,
-        "MU": NaN,
-        "NOW": NaN,
-        "NVDA": NaN,
-        "ORCL": NaN,
-        "PLTR": NaN,
-        "SHOP": NaN,
-        "SMCI": NaN,
-        "SNDK": NaN,
-        "SOFI": NaN,
-        "TSLA": NaN,
-        "TSM": NaN
-      }
-    },
-    {
-      "channel_name": "Financial Education",
-      "video_id": "xqBUCutuqjc",
-      "title": "When AMD Grew to a Third of My Account",
-      "url": "https://www.youtube.com/watch?v=xqBUCutuqjc",
-      "published": "2026-12-23T12:00:36+00:00",
-      "analysis": {
-        "summary_ja": "<b>AMD</b> の株価上昇とAI関連需要が加速していることから、ポートフォリオの3分の1を同銘柄に割り当てた。売上と利益の成長率が加速し、半導体サプライチェーンでの位置づけが強化されている点を根拠に、今後も上昇余地があると判断。目標価格は現在の価格から約30%上昇を見込んで設定している。",
-        "tickers": [
-          "AMD"
-        ],
-        "undervalued_picks": [
-          "AMD"
-        ],
-        "key_points": [
-          "AIとデータセンター向けの需要増加が <b>AMD</b> の売上を牽引している。",
-          "同社のCPUとGPUの技術的優位性が競合他社に対して差別化要因となっている。",
-          "現在の株価は業績成長率に対して割安感があり、30%程度の上昇余地があると見ている。"
-        ],
-        "sentiment": "bullish",
-        "topics": [
-          "個別銘柄分析",
-          "マクロ経済",
-          "投資戦略"
-        ],
-        "importance": 4,
-        "has_thesis": true,
-        "promoLevel": "medium"
-      },
-      "price_snapshot": {
-        "AAPL": NaN,
-        "AMD": NaN,
-        "AMZN": NaN,
-        "ASML": NaN,
-        "ASTS": NaN,
-        "AXON": NaN,
-        "BAC": NaN,
-        "BMNR": NaN,
-        "CRM": NaN,
-        "GOOGL": NaN,
-        "META": NaN,
-        "MRVL": NaN,
-        "MSFT": NaN,
-        "MU": NaN,
-        "NOW": NaN,
-        "NVDA": NaN,
-        "ORCL": NaN,
-        "PLTR": NaN,
-        "SHOP": NaN,
-        "SMCI": NaN,
-        "SNDK": NaN,
-        "SOFI": NaN,
-        "TSLA": NaN,
-        "TSM": NaN
-      }
-    },
-    {
-      "channel_name": "Brian Stoffel",
-      "video_id": "rDZi2qPS8pU",
-      "title": "52-Week Low: Which tech stock is the BEST BUY Right now? GOOGL vs NOW vs ORCL",
-      "url": "https://www.youtube.com/watch?v=rDZi2qPS8pU",
-      "published": "2026-12-23T06:13:08+00:00",
-      "analysis": {
-        "summary_ja": "<b>GOOGL</b> が最も割安で成長余地が大きく、現在の株価は52週安水準に近いため、長期的な買い場と評価される。一方、<b>NOW</b> と<b>ORCL</b> はそれぞれ高評価が織り込まれており、短期的な上昇余地は限定的と判断される。",
-        "tickers": [
-          "GOOGL",
-          "NOW",
-          "ORCL"
-        ],
-        "undervalued_picks": [
-          "GOOGL"
-        ],
-        "key_points": [
-          "GOOGL は広告収益とクラウド事業の両輪で安定したキャッシュフローを確保している。",
-          "NOW はサブスクリプションモデルだが、成長率が減速しておりバリュエーションが高め。",
-          "ORCL はエンタープライズ向けソフトウェアで堅実だが、AI投資のリターンが不透明。",
-          "GOOGL の株価は52週安付近に位置し、PER が同業平均を下回っている。"
-        ],
-        "sentiment": "bullish",
-        "topics": [
-          "個別銘柄分析",
-          "バリュエーション",
-          "成長分析"
-        ],
-        "importance": 4,
-        "has_thesis": true,
-        "promoLevel": "low"
-      },
-      "price_snapshot": {
-        "AAPL": NaN,
-        "AMD": NaN,
-        "AMZN": NaN,
-        "ASML": NaN,
-        "ASTS": NaN,
-        "AXON": NaN,
-        "BAC": NaN,
-        "BMNR": NaN,
-        "CRM": NaN,
-        "GOOGL": NaN,
-        "META": NaN,
-        "MRVL": NaN,
-        "MSFT": NaN,
-        "MU": NaN,
-        "NOW": NaN,
-        "NVDA": NaN,
-        "ORCL": NaN,
-        "PLTR": NaN,
-        "SHOP": NaN,
-        "SMCI": NaN,
-        "SNDK": NaN,
-        "SOFI": NaN,
-        "TSLA": NaN,
-        "TSM": NaN
-      }
-    },
-    {
-      "channel_name": "Parkev's Picks",
-      "video_id": "ofoJSEGbfLA",
-      "title": "How Nvidia Stock Could be Impacted By Export Restrictions | #nvda #nvdastock #nvidiastock #aistocks",
-      "url": "https://www.youtube.com/watch?v=ofoJSEGbfLA",
-      "published": "2026-12-23T04:11:00+00:00",
-      "analysis": {
-        "summary_ja": "<b>NVDA</b>への米国輸出規制が拡大すると、中国やその他の制限対象国への売上が減少し、短期的な収益成長が鈍化するリスクがある。一方で、同社のAIチップ需要は依然として高く、長期的な市場シェアは維持できる可能性があるが、現在の高評価がリスク要因となる。",
-        "tickers": [
-          "NVDA"
-        ],
-        "undervalued_picks": [],
-        "key_points": [
-          "米国政府の輸出規制強化が<b>NVDA</b>の中国向け売上を直接縮小させる可能性がある。",
-          "AI関連需要は依然として堅調で、長期的な成長余地は残っている。",
-          "規制リスクと高いバリュエーションが短期的な株価下落圧力になる。",
-          "代替市場へのシフトやサプライチェーンの多様化がリスク緩和策として重要。"
-        ],
-        "sentiment": "bearish",
-        "topics": [
-          "個別銘柄分析",
-          "マクロ経済",
-          "市場見通し"
-        ],
-        "importance": 4,
-        "has_thesis": true,
-        "promoLevel": "medium"
-      },
-      "price_snapshot": {
-        "AAPL": NaN,
-        "AMD": NaN,
-        "AMZN": NaN,
-        "ASML": NaN,
-        "ASTS": NaN,
-        "AXON": NaN,
-        "BAC": NaN,
-        "BMNR": NaN,
-        "CRM": NaN,
-        "GOOGL": NaN,
-        "META": NaN,
-        "MRVL": NaN,
-        "MSFT": NaN,
-        "MU": NaN,
-        "NOW": NaN,
-        "NVDA": NaN,
-        "ORCL": NaN,
-        "PLTR": NaN,
-        "SHOP": NaN,
-        "SMCI": NaN,
-        "SNDK": NaN,
-        "SOFI": NaN,
-        "TSLA": NaN,
-        "TSM": NaN
+        "AAPL": 345.67,
+        "ALAB": 207.05,
+        "AMZN": 274.21,
+        "AXON": 440.53,
+        "GOOGL": 292.91,
+        "META": 736.89,
+        "MRVL": 160.61,
+        "MSFT": 466.63,
+        "MU": 760.19,
+        "NVDA": 141.83,
+        "PLTR": 208.16,
+        "SHOP": 179.99,
+        "SNDK": 87.46,
+        "SOFI": 13.36,
+        "TSLA": 393.52
       }
     }
   ]
